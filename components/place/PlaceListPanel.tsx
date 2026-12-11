@@ -46,7 +46,7 @@ export function PlaceListPanel({
   if (places.length === 0) {
     return (
       <div className="border-t border-[#2c2824]/35 pt-5">
-        <p className="font-serif-display text-[22px] font-normal text-[#2c2824]">
+        <p className="font-serif-display text-balance text-[22px] font-normal text-[#2c2824]">
           {lang === 'kr'
             ? '조건에 맞는 장소가 없습니다.'
             : 'No venues match the current filter.'}
@@ -54,9 +54,9 @@ export function PlaceListPanel({
         <button
           type="button"
           onClick={onResetFilters}
-          className="wayfinding-focus font-grotesque shutter-pill mt-3 inline-flex cursor-pointer items-center rounded-full border border-[#2c2824] bg-[#faf7f2] px-4 py-1.5 text-[13px] font-medium tracking-[0.02em] text-[#2c2824]"
+          className="wayfinding-focus font-grotesque shutter-pill mt-4 inline-flex cursor-pointer items-center rounded-full border border-[#2c2824] bg-[#faf7f2] px-5 py-2 text-[13px] font-semibold leading-none tracking-[0.02em] text-[#2c2824]"
         >
-          {lang === 'kr' ? '필터 초기화' : 'RESET FILTERS'}
+          {lang === 'kr' ? '필터 초기화' : 'Reset filters'}
         </button>
       </div>
     );
@@ -113,7 +113,7 @@ export function PlaceListPanel({
                 <div className="min-w-0">
                   <div className="flex items-start justify-between gap-2.5">
                     <h2
-                      className={`font-grotesque min-w-0 text-[18px] font-semibold leading-[1.35] tracking-[-0.01em] text-[#2c2824] ${
+                      className={`font-grotesque min-w-0 text-balance text-[18px] font-semibold leading-[1.35] tracking-[-0.01em] text-[#2c2824] ${
                         isSelected ? 'underline decoration-2 underline-offset-4' : ''
                       }`}
                     >

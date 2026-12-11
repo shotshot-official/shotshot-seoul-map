@@ -23,8 +23,8 @@
 ### ✅ 필수 준수 사항 (Mandatory Invariants)
 1. **좌표 순서 명시적 변환**: KML `<coordinates>`는 `longitude,latitude,altitude` 순서입니다. 도메인 모델은 `{ lat: number; lng: number }`로 정규화하고, MapLibre API 전달 시에만 `[lng, lat]` 튜플로 변환하십시오.
 2. **초기 Google 지도 19개 장소 100% 보존 및 빈 폴더 방어**: 공유 Google My Maps의 4개 폴더(`Gym` 5, `Badminton` 0, `Boxing` 10, `Sauna` 4 = 총 19개 장소)가 누락 없이 표시되어야 하며, `Badminton`처럼 장소가 0개인 빈 폴더도 오류 없이 처리해야 합니다.
-3. **샌드스톤 & 차드 팀버 아키텍처 아틀라스 시스템 (`DESIGN.md` — `sondaven.com/en` 색감·모티프 재해석)**: Travertine(`#d8cebe`) / Limestone(`#e7e0d3`) / Sandstone(`#a89474`) / Route(`#cabba2`) 배경과 Charred Timber(`#2c2824`) 단일 잉크 및 `.theme_on-dark` 반전 상세 패널(`#efeae1` 본문 + `01 / 19` 원형 Prev/Next 스태퍼), 3-존 헤더 + `2px+1px` 이중 구분선(`.arch-divider`), `Marcellus` + `Libre Franklin` + `Noto Sans KR` 6단계 타입 램프(`32/22/18/15/13/11px`), 코너 브라켓이 없는 깔끔한 `0px` 사각 지도 창, 동심원 타깃 락 번호 핀, 단일 텍스트 노드 `.shutter-pill`을 준수하십시오.
-4. **외국인 우선 영어/한국어 전환 + 현지 한국어 길찾기**: 헤더 우측 `EN / KR` 토글을 제공하되, 다크 상세 패널 내부에서는 택시·입구 안내를 위한 한국어 장소명 복사 및 큰 화면 카드를 함께 제공하십시오. 사진이 0장일 때는 합성 대체 이미지를 넣지 않고 깔끔하게 생략하십시오. 지도 모서리 꺽쇠 오버레이나 중복 텍스트 롤 클론(`.roll-pill`)을 사용하지 마십시오.
+3. **웜 알라바스터 & 샌드스톤 아키텍처 아틀라스 시스템 (`DESIGN.md` — `sondaven.com/en` 색감·모티프 재해석)**: Alabaster(`#faf7f2`) / Parchment(`#f3eee5`) / Travertine(`#ece5d8`) / Stone Band(`#e2dacb`) / Sandstone(`#a89474`) / Charred Timber(`#2c2824`) + 5종 미네랄 카테고리 포인트 컬러로 구성된 13색 토큰 팔레트, 3-존 대칭 헤더 + `2px+1px` 이중 구분선(`.arch-divider`), `Marcellus` + `Libre Franklin` + `Noto Sans KR` 6단계 타입 램프(`32/22/18/15/13/11px`), 코너 브라켓이 없는 깔끔한 `0px` 사각 지도 창, 미네랄 포인트 링 핀, 단일 텍스트 노드 `.shutter-pill`을 준수하십시오.
+4. **외국인 우선 영어/한국어 전환 + 현지 한국어 길찾기 + 무크롭 실사진 갤러리**: 헤더 우측 `EN / KR` 토글을 제공하되, `#faf7f2` 알라바스터 상세 시트 내부에서는 택시·입구 안내를 위한 한국어 장소명 복사 및 큰 화면 카드를 함께 제공하십시오. 구글 지도에서 수집한 실사진은 `object-contain` + `#ece5d8` 매트로 비율 크롭 없이 표시하고 포털 라이트박스로 확대하며, 사진이 0장일 때는 합성 대체 이미지를 넣지 않고 깔끔하게 생략하십시오. 지도 모서리 꺽쇠 오버레이나 어두운 다크 카드 반전 패널을 사용하지 마십시오.
 
 ---
 

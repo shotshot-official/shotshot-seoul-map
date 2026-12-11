@@ -1,6 +1,7 @@
 'use client';
 
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
   CATEGORY_META,
   ENABLE_PHOTO_ROUTES,
@@ -61,6 +62,21 @@ export function MapExplorerShell({
     cta: ServiceCtaConfig;
     contextName: string;
   } | null>(null);
+
+  useEffect(() => {
+    if (!pilotModal) {
+      return;
+    }
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setPilotModal(null);
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [pilotModal]);
 
   const filteredPlaces = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
@@ -189,6 +205,21 @@ export function MapExplorerShell({
   const pageGroundClass =
     mode === 'routes' ? 'bg-[#ece5d8]' : 'bg-[#f3eee5]';
 
+  const nextMobileView: MobileLayoutView =
+    mobileView === 'split' ? 'map' : mobileView === 'map' ? 'list' : 'split';
+  const mobileViewLabel =
+    lang === 'kr'
+      ? nextMobileView === 'map'
+        ? '지도 크게 보기로 전환'
+        : nextMobileView === 'list'
+          ? '목록 보기로 전환'
+          : '함께 보기로 전환'
+      : nextMobileView === 'map'
+        ? 'Switch to Map view'
+        : nextMobileView === 'list'
+          ? 'Switch to List view'
+          : 'Switch to Split view';
+
   const selectedIndexFormatted =
     selectedIndex >= 0
       ? String(selectedIndex + 1).padStart(2, '0')
@@ -203,135 +234,194 @@ export function MapExplorerShell({
     <div
       className={`flex min-h-[100dvh] w-full flex-col text-[#2c2824] transition-colors duration-200 ${pageGroundClass}`}
     >
-      {/* Architectural 3-Zone Header Band + Double Rule */}
-      <header className="bg-[#e2dacb] px-[3.5%] pt-3 md:px-[2.5%] md:pt-4">
-        <div className="flex flex-wrap items-center justify-between gap-y-2 gap-x-3 pb-2.5 md:pb-3.5">
-          {/* Left on Mobile/Tablet Portrait (< lg): Studio link; Left on lg+: Full Nav */}
-          <a
-            href={STUDIO_HUB_URL}
-            className="wayfinding-focus font-grotesque order-1 inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] opacity-70 transition-opacity hover:opacity-100 lg:hidden"
-          >
-            <span>← {lang === 'kr' ? '스튜디오' : 'STUDIO'}</span>
-          </a>
-
-          <nav
-            aria-label="Primary map modes"
-            className="order-4 flex items-center gap-2.5 whitespace-nowrap lg:order-1 lg:flex-1 lg:gap-3"
-          >
+      {/* Architectural Single-Row Symmetrical 3-Zone Header + Double Rule */}
+      <header className="bg-[#e2dacb] px-[3%] pt-2.5 md:px-[2.5%] md:pt-4">
+        <div className="flex items-center justify-between gap-1.5 pb-2.5 md:grid md:grid-cols-[1fr_auto_1fr] md:gap-3 md:pb-3.5">
+          {/* Left Zone: Icon-only compact switcher on mobile (<md); full Studio + SPOTS/ROUTES on tablet/desktop (md+) */}
+          <div className="flex shrink-0 items-center justify-start gap-1 md:min-w-0 md:gap-3">
             <a
               href={STUDIO_HUB_URL}
-              className="wayfinding-focus font-grotesque hidden items-center gap-1 whitespace-nowrap text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] opacity-65 transition-opacity hover:opacity-100 lg:inline-flex"
-            >
-              <span>← {lang === 'kr' ? '스튜디오' : 'STUDIO'}</span>
-            </a>
-
-            <span
-              aria-hidden="true"
-              className="hidden h-3.5 w-[1px] bg-[#2c2824]/35 lg:inline-block"
-            />
-
-            <button
-              type="button"
-              onClick={() => handleModeChange('places')}
-              aria-pressed={mode === 'places'}
-              className={`wayfinding-focus font-grotesque inline-flex cursor-pointer items-center gap-1.5 border-0 bg-transparent p-0 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] ${
-                mode === 'places' ? 'underline decoration-2 underline-offset-4' : 'opacity-65 hover:opacity-100'
-              }`}
+              aria-label={lang === 'kr' ? '스튜디오 허브로 이동' : 'Back to Shotshot Studio'}
+              title={lang === 'kr' ? '스튜디오 허브' : 'Shotshot Studio'}
+              className="wayfinding-focus inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#2c2824]/55 bg-[#faf7f2] text-[#2c2824] transition-colors hover:bg-[#e2dacb] md:hidden"
             >
               <svg
-                width="10"
-                height="10"
-                viewBox="0 0 12 12"
-                fill="currentColor"
+                width="13"
+                height="13"
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
                 aria-hidden="true"
-                className={`transition-transform duration-300 ${
-                  mode === 'places' ? 'rotate-0' : 'rotate-90 opacity-40'
+              >
+                <path d="M10.5 3.5 6 8l4.5 4.5" />
+                <path d="M6.5 8h6.5" />
+              </svg>
+            </a>
+
+            <nav
+              aria-label="Primary map modes"
+              className="inline-flex h-7 shrink-0 items-center rounded-full border border-[#2c2824]/55 bg-[#faf7f2] p-0.5 md:hidden"
+            >
+              <button
+                type="button"
+                onClick={() => handleModeChange('places')}
+                aria-pressed={mode === 'places'}
+                aria-label={lang === 'kr' ? `장소 ${places.length}` : `Spots (${places.length})`}
+                title={lang === 'kr' ? `장소 ${places.length}` : `Spots ${places.length}`}
+                className={`wayfinding-focus inline-flex h-6 w-6 cursor-pointer items-center justify-center rounded-full transition-colors ${
+                  mode === 'places'
+                    ? 'bg-[#a89474] text-[#2c2824]'
+                    : 'bg-transparent text-[#3b352f] hover:text-[#2c2824]'
                 }`}
               >
-                <path d="M6 0L7.4 4.6L12 6L7.4 7.4L6 12L4.6 7.4L0 6L4.6 4.6L6 0Z" />
-              </svg>
-              <span>
-                {lang === 'kr' ? `장소 ${places.length}` : `SPOTS ${places.length}`}
-              </span>
-            </button>
-
-            {ENABLE_PHOTO_ROUTES && routes.length > 0 ? (
-              <>
-                <span
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
                   aria-hidden="true"
-                  className="h-3.5 w-[1px] bg-[#2c2824]/35"
-                />
+                >
+                  <path d="M8 1.8a4.3 4.3 0 0 0-4.3 4.3c0 3 4.3 7.9 4.3 7.9s4.3-4.9 4.3-7.9A4.3 4.3 0 0 0 8 1.8Z" />
+                  <circle cx="8" cy="6.1" r="1.4" />
+                </svg>
+              </button>
+
+              {ENABLE_PHOTO_ROUTES && routes.length > 0 ? (
                 <button
                   type="button"
                   onClick={() => handleModeChange('routes')}
                   aria-pressed={mode === 'routes'}
-                  className={`wayfinding-focus font-grotesque inline-flex cursor-pointer items-center gap-1.5 border-0 bg-transparent p-0 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] ${
-                    mode === 'routes' ? 'underline decoration-2 underline-offset-4' : 'opacity-65 hover:opacity-100'
-                  }`}
-                >
-                  <svg
-                    width="10"
-                    height="10"
-                    viewBox="0 0 12 12"
-                    fill="currentColor"
-                    aria-hidden="true"
-                    className={`transition-transform duration-300 ${
-                      mode === 'routes' ? 'rotate-0' : 'rotate-90 opacity-40'
-                    }`}
-                  >
-                    <path d="M6 0L7.4 4.6L12 6L7.4 7.4L6 12L4.6 7.4L0 6L4.6 4.6L6 0Z" />
-                  </svg>
-                  <span className="tabular-nums">
-                    {lang === 'kr'
-                      ? `추천코스 ${routes.length}`
-                      : `ROUTES ${routes.length}`}
-                  </span>
-                </button>
-              </>
-            ) : null}
-          </nav>
-
-          {/* Center: Chiseled Serif Brand Wordmark */}
-          <h1 className="font-serif-display order-2 text-center text-[22px] font-normal leading-[1.05] tracking-[0.02em] text-[#2c2824] md:text-[32px] lg:order-2">
-            SHOTSHOT MAP
-          </h1>
-
-          {/* Mobile/Tablet View Switcher Pill (< lg) */}
-          <div
-            className="order-5 inline-flex shrink-0 items-center rounded-full border border-[#2c2824]/50 bg-[#faf7f2] p-0.5 lg:hidden"
-            role="group"
-            aria-label="Layout view mode"
-          >
-            {(
-              [
-                { id: 'split', en: 'Split', kr: '함께' },
-                { id: 'map', en: 'Map', kr: '지도' },
-                { id: 'list', en: 'List', kr: '목록' },
-              ] as const
-            ).map((option) => {
-              const active = mobileView === option.id;
-              return (
-                <button
-                  key={option.id}
-                  type="button"
-                  onClick={() => setMobileView(option.id)}
-                  aria-pressed={active}
-                  className={`wayfinding-focus font-grotesque cursor-pointer rounded-full px-2.5 py-0.5 text-[11px] font-semibold tracking-[0.04em] transition-colors ${
-                    active
+                  aria-label={lang === 'kr' ? `추천코스 ${routes.length}` : `Routes (${routes.length})`}
+                  title={lang === 'kr' ? `추천코스 ${routes.length}` : `Routes ${routes.length}`}
+                  className={`wayfinding-focus inline-flex h-6 w-6 cursor-pointer items-center justify-center rounded-full transition-colors ${
+                    mode === 'routes'
                       ? 'bg-[#a89474] text-[#2c2824]'
                       : 'bg-transparent text-[#3b352f] hover:text-[#2c2824]'
                   }`}
                 >
-                  {lang === 'kr' ? option.kr : option.en}
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="3.5" cy="11.5" r="1.7" />
+                    <circle cx="12.5" cy="4.5" r="1.7" />
+                    <path d="M5.2 11.2c2.8 0 2.2-6.4 5.6-6.6" />
+                  </svg>
                 </button>
-              );
-            })}
+              ) : null}
+            </nav>
+
+            <nav
+              aria-label="Primary map modes"
+              className="hidden items-center gap-2.5 whitespace-nowrap md:flex lg:gap-3"
+            >
+              <a
+                href={STUDIO_HUB_URL}
+                className="wayfinding-focus font-grotesque inline-flex items-center gap-1 whitespace-nowrap text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] opacity-65 transition-opacity hover:opacity-100"
+              >
+                <span>← {lang === 'kr' ? '스튜디오' : 'STUDIO'}</span>
+              </a>
+
+              <span
+                aria-hidden="true"
+                className="h-3.5 w-[1px] bg-[#2c2824]/35"
+              />
+
+              <button
+                type="button"
+                onClick={() => handleModeChange('places')}
+                aria-pressed={mode === 'places'}
+                className={`wayfinding-focus font-grotesque inline-flex cursor-pointer items-center gap-1.5 border-0 bg-transparent p-0 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] ${
+                  mode === 'places' ? 'underline decoration-2 underline-offset-4' : 'opacity-65 hover:opacity-100'
+                }`}
+              >
+                <svg
+                  width="10"
+                  height="10"
+                  viewBox="0 0 12 12"
+                  fill="currentColor"
+                  aria-hidden="true"
+                  className={`transition-transform duration-300 ${
+                    mode === 'places' ? 'rotate-0' : 'rotate-90 opacity-40'
+                  }`}
+                >
+                  <path d="M6 0L7.4 4.6L12 6L7.4 7.4L6 12L4.6 7.4L0 6L4.6 4.6L6 0Z" />
+                </svg>
+                <span>
+                  {lang === 'kr' ? `장소 ${places.length}` : `SPOTS ${places.length}`}
+                </span>
+              </button>
+
+              {ENABLE_PHOTO_ROUTES && routes.length > 0 ? (
+                <>
+                  <span
+                    aria-hidden="true"
+                    className="h-3.5 w-[1px] bg-[#2c2824]/35"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => handleModeChange('routes')}
+                    aria-pressed={mode === 'routes'}
+                    className={`wayfinding-focus font-grotesque inline-flex cursor-pointer items-center gap-1.5 border-0 bg-transparent p-0 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] ${
+                      mode === 'routes' ? 'underline decoration-2 underline-offset-4' : 'opacity-65 hover:opacity-100'
+                    }`}
+                  >
+                    <svg
+                      width="10"
+                      height="10"
+                      viewBox="0 0 12 12"
+                      fill="currentColor"
+                      aria-hidden="true"
+                      className={`transition-transform duration-300 ${
+                        mode === 'routes' ? 'rotate-0' : 'rotate-90 opacity-40'
+                      }`}
+                    >
+                      <path d="M6 0L7.4 4.6L12 6L7.4 7.4L6 12L4.6 7.4L0 6L4.6 4.6L6 0Z" />
+                    </svg>
+                    <span className="tabular-nums">
+                      {lang === 'kr'
+                        ? `추천코스 ${routes.length}`
+                        : `ROUTES ${routes.length}`}
+                    </span>
+                  </button>
+                </>
+              ) : null}
+            </nav>
           </div>
 
-          {/* Right: EN / KR Toggle + Categories Quick Pill */}
-          <div className="order-3 flex items-center justify-end gap-2 lg:flex-1 lg:gap-3">
+          {/* Center: Chiseled Serif Brand Wordmark */}
+          <h1 className="font-serif-display min-w-0 truncate whitespace-nowrap text-center text-[18px] font-normal leading-[1.05] tracking-[0.02em] text-[#2c2824] sm:text-[22px] lg:text-[32px]">
+            SHOTSHOT MAP
+          </h1>
+
+          {/* Right Zone: Single Language Button (<md) / EN|KR (md+) + Next-View Icon (<lg) + Categories (lg+) */}
+          <div className="flex shrink-0 items-center justify-end gap-1 md:min-w-0 md:gap-2.5 lg:gap-3">
+            <button
+              type="button"
+              onClick={() => setLang((prev) => (prev === 'en' ? 'kr' : 'en'))}
+              aria-label={lang === 'en' ? 'Switch language to Korean' : 'Switch language to English'}
+              title={lang === 'en' ? '한국어로 전환' : 'Switch to English'}
+              className="wayfinding-focus font-grotesque inline-flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-full border border-[#2c2824]/55 bg-[#faf7f2] text-[11px] font-semibold tracking-[0.04em] text-[#2c2824] transition-colors hover:bg-[#e2dacb] md:hidden"
+            >
+              {lang === 'en' ? 'KR' : 'EN'}
+            </button>
+
             <div
-              className="font-grotesque flex items-center gap-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]"
+              className="font-grotesque hidden items-center gap-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] md:flex"
               role="group"
               aria-label="Language toggle"
             >
@@ -347,7 +437,9 @@ export function MapExplorerShell({
               >
                 EN
               </button>
-              <span aria-hidden="true">/</span>
+              <span aria-hidden="true" className="opacity-50">
+                /
+              </span>
               <button
                 type="button"
                 onClick={() => setLang('kr')}
@@ -361,6 +453,59 @@ export function MapExplorerShell({
                 KR
               </button>
             </div>
+
+            <button
+              type="button"
+              onClick={() => setMobileView(nextMobileView)}
+              aria-label={mobileViewLabel}
+              title={mobileViewLabel}
+              className="wayfinding-focus inline-flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-full border border-[#2c2824]/60 bg-[#faf7f2] text-[#2c2824] transition-colors hover:bg-[#a89474] md:h-8 md:w-8 lg:hidden"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                {nextMobileView === 'split' && (
+                  <>
+                    <rect
+                      x="2"
+                      y="2"
+                      width="12"
+                      height="5.5"
+                      rx="1"
+                      fill="#a89474"
+                      fillOpacity="0.4"
+                    />
+                    <path d="M2.5 10.5h11M2.5 13.5h8" />
+                  </>
+                )}
+                {nextMobileView === 'map' && (
+                  <>
+                    <path
+                      d="M2 3.5 6 2l4 1.5L14 2v10.5L10 14l-4-1.5L2 14V3.5Z"
+                      fill="#a89474"
+                      fillOpacity="0.35"
+                    />
+                    <path d="M6 2v10.5M10 3.5V14" />
+                  </>
+                )}
+                {nextMobileView === 'list' && (
+                  <>
+                    <circle cx="3" cy="4" r="0.9" fill="currentColor" stroke="none" />
+                    <circle cx="3" cy="8" r="0.9" fill="currentColor" stroke="none" />
+                    <circle cx="3" cy="12" r="0.9" fill="currentColor" stroke="none" />
+                    <path d="M5.5 4h8M5.5 8h8M5.5 12h6" />
+                  </>
+                )}
+              </svg>
+            </button>
 
             {mode === 'places' ? (
               <button
@@ -450,12 +595,14 @@ export function MapExplorerShell({
                       <img
                         src={selectedPlace.photos[0].url}
                         alt={selectedPlace.photos[0].alt}
+                        loading="lazy"
+                        decoding="async"
                         className="h-full w-full object-cover"
                       />
                     </div>
                   ) : null}
                   <div className="min-w-0 flex-1">
-                    <p className="font-serif-display text-[18px] leading-[1.3] text-[#2c2824]">
+                    <p className="font-grotesque text-balance text-[18px] font-semibold leading-[1.35] tracking-[-0.01em] text-[#2c2824]">
                       {lang === 'kr' && selectedPlace.nameKo
                         ? selectedPlace.nameKo
                         : selectedPlace.nameEn}
@@ -469,7 +616,7 @@ export function MapExplorerShell({
                   <button
                     type="button"
                     onClick={() => setMobileView('split')}
-                    className="wayfinding-focus font-grotesque shutter-pill cursor-pointer rounded-full border border-[#2c2824] bg-[#a89474] px-3.5 py-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]"
+                    className="wayfinding-focus font-grotesque shutter-pill-sand inline-flex min-h-[30px] cursor-pointer items-center rounded-full border border-[#2c2824] bg-[#a89474] px-3.5 py-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]"
                   >
                     {lang === 'kr' ? '상세 보기' : 'VIEW DETAILS'}
                   </button>
@@ -478,10 +625,12 @@ export function MapExplorerShell({
                       href={selectedPlace.naverMapUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="wayfinding-focus font-grotesque inline-flex items-center gap-1 rounded-full border border-[#2c2824]/55 bg-[#faf7f2] px-3.5 py-1 text-[11px] font-semibold tracking-[0.04em] text-[#2c2824]"
+                      className="wayfinding-focus font-grotesque shutter-pill inline-flex min-h-[30px] items-center gap-1 rounded-full border border-[#2c2824] bg-[#faf7f2] px-3.5 py-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]"
                     >
-                      <span>Naver Map</span>
-                      <span aria-hidden="true">↗</span>
+                      <span>{lang === 'kr' ? '네이버 지도' : 'NAVER MAP'}</span>
+                      <span className="shutter-arrow" aria-hidden="true">
+                        ↗
+                      </span>
                     </a>
                   ) : null}
                 </div>
@@ -570,43 +719,50 @@ export function MapExplorerShell({
         </span>
       </footer>
 
-      {/* Warm Alabaster Pilot Service Dialog */}
-      {pilotModal ? (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#2c2824]/45 p-4"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Pilot service information"
-        >
-          <div className="w-full max-w-md border-2 border-[#2c2824] border-t-4 border-t-[#a89474] bg-[#faf7f2] p-6 text-[#2c2824]">
-            <div className="flex items-center justify-between gap-2 border-b border-[#2c2824]/20 pb-3">
-              <span className="rounded-full border border-[#2c2824] bg-[#a89474] px-2.5 py-0.5 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]">
-                PILOT STAGE
-              </span>
-              <button
-                type="button"
-                onClick={() => setPilotModal(null)}
-                className="wayfinding-focus font-grotesque shutter-pill cursor-pointer rounded-full border border-[#2c2824] bg-[#e2dacb] px-3.5 py-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]"
+      {/* Warm Alabaster Pilot Service Dialog (portaled to body) */}
+      {pilotModal && typeof document !== 'undefined'
+        ? createPortal(
+            <div
+              className="fixed inset-0 z-50 flex items-center justify-center overscroll-contain bg-[#2c2824]/45 p-4"
+              role="dialog"
+              aria-modal="true"
+              aria-label="Pilot service information"
+              onClick={() => setPilotModal(null)}
+            >
+              <div
+                className="w-full max-w-md border-2 border-[#2c2824] border-t-4 border-t-[#a89474] bg-[#faf7f2] p-6 text-[#2c2824]"
+                onClick={(event) => event.stopPropagation()}
               >
-                CLOSE
-              </button>
-            </div>
+                <div className="flex items-center justify-between gap-2 border-b border-[#2c2824]/20 pb-3">
+                  <span className="font-grotesque rounded-full border border-[#2c2824] bg-[#a89474] px-2.5 py-0.5 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]">
+                    {lang === 'kr' ? '파일럿 단계' : 'PILOT STAGE'}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setPilotModal(null)}
+                    className="wayfinding-focus font-grotesque shutter-pill cursor-pointer rounded-full border border-[#2c2824] bg-[#e2dacb] px-3.5 py-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]"
+                  >
+                    {lang === 'kr' ? '닫기' : 'CLOSE'}
+                  </button>
+                </div>
 
-            <h3 className="font-serif-display mt-4 text-[22px] font-normal leading-[1.25] text-[#2c2824]">
-              {pilotModal.cta.headline}
-            </h3>
-            <p className="mt-1 text-[13px] font-medium text-[#6e6256]">
-              at {pilotModal.contextName}
-            </p>
-            <p className="mt-3 text-[15px] leading-[1.6] text-[#2c2824]">
-              {pilotModal.cta.description}
-            </p>
-            <p className="mt-3 border-t border-[#2c2824]/20 pt-3 text-[13px] leading-[1.5] text-[#3b352f]">
-              Booking procedures, session pricing, and photo delivery options are currently being finalized by the Shotshot team. Exploring the map and walking routes remains free.
-            </p>
-          </div>
-        </div>
-      ) : null}
+                <h3 className="font-serif-display mt-4 text-balance text-[22px] font-normal leading-[1.25] text-[#2c2824]">
+                  {pilotModal.cta.headline}
+                </h3>
+                <p className="mt-1 text-[13px] font-medium text-[#6e6256]">
+                  at {pilotModal.contextName}
+                </p>
+                <p className="mt-3 text-[15px] leading-[1.6] text-[#2c2824]">
+                  {pilotModal.cta.description}
+                </p>
+                <p className="mt-3 border-t border-[#2c2824]/20 pt-3 text-[13px] leading-[1.5] text-[#3b352f]">
+                  Booking procedures, session pricing, and photo delivery options are currently being finalized by the Shotshot team. Exploring the map and walking routes remains free.
+                </p>
+              </div>
+            </div>,
+            document.body,
+          )
+        : null}
     </div>
   );
 }

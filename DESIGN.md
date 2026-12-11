@@ -129,66 +129,73 @@ Venue entries and route stops use a `grid-cols-[32px_1fr]` architectural hang-li
 
 ## Colors
 
-All colors form an 8-stop warm light-surface spectrum calibrated for crisp daylight readability (`>= 5.65:1` across labels and `>= 10:1` across prose).
+All colors form a 13-token architectural palette: 8 warm paper-and-stone neutrals/surfaces calibrated for daylight readability (`>= 5.65:1` across labels and `>= 10:1` across prose) plus 5 muted mineral accents reserved for `CategoryStampIcon` fills and active map pin rings.
 
 ### Primary
 - **Charred Timber** (`#2c2824`): Primary headings, body ink, borders, architectural double-rules, and active route card borders (`13.8:1` on `#faf7f2`).
-- **Sandstone Ochre** (`#a89474`): Active filter/theme pills, selected map pins, detail sheet top accent bar, `Naver Map ↗` CTA fill, and soft duotone icon fills (`5.03:1` with `#2c2824`).
+- **Sandstone Ochre** (`#a89474`): Active filter/theme pills, selected surfaces, detail sheet top accent bar, and primary `Naver Map ↗` CTA fill (`5.03:1` with `#2c2824`).
 
 ### Secondary
-- **Umber Secondary** (`#3b352f`): Bilingual Korean subtitles, attribution text, and metadata strips (`10.2:1` on `#f3eee5`).
+- **Umber Secondary** (`#3b352f`): Bilingual subtitles, attribution text, and metadata strips (`10.2:1` on `#f3eee5`).
 - **Umbrage Muted** (`#6e6256`): Tracked `11px` specification keys (`PRICING`, `SCHEDULE`, `FACILITIES`, `VISITOR NOTES`) on `#faf7f2` alabaster sheets (`5.65:1`).
 
 ### Tertiary
-- **Soft Travertine** (`#ece5d8`): `ROUTES` page ground and embedded Korean Taxi Pass blocks inside `#faf7f2` detail sheets.
+- **Soft Travertine** (`#ece5d8`): `ROUTES` page ground, embedded Korean Taxi Pass blocks, and uncropped photo stage matting inside `#faf7f2` detail sheets.
+
+### Mineral Category Accents (5 Tokens)
+- **Terracotta Boxing** (`#c96a56`): `boxing`, `martial-arts` icon fill, sauna steam stroke, and active pin focus ring.
+- **Slate Steel Gym** (`#637f91`): `gym` dumbbell plate fill and active pin focus ring.
+- **Hinoki Amber Sauna** (`#cc8a48`): `sauna` / `dance` fill and active pin focus ring.
+- **Court Sage Badminton** (`#6d8f69`): `badminton` shuttlecock feather fill and active pin focus ring.
+- **Dusty Plum Photo** (`#8c7298`): `photo-spot` / `pilates` fill and active pin focus ring.
 
 ### Neutral
 - **Alabaster Sheet** (`#faf7f2`): Active detail sheets (`PlaceDetailView`, `pilotModal`), Route Pilot CTA cards, map pins, `+ / -` controls, reset/attribution capsules, and resting category tags.
 - **Parchment Canvas** (`#f3eee5`): Primary scrollable canvas in `SPOTS` mode.
-- **Stone Band** (`#e2dacb`): Header band, footer band, Category Index Drawer, and secondary action pills (`Close`, `Google Maps` hover).
+- **Stone Band** (`#e2dacb`): Header band, footer band, Category Index Drawer, and secondary utility pills (`Close`, modal close buttons).
 
 ### Named Rules
-**The Light Paper-on-Stone Layering Rule.** Layer surfaces cleanly from `#f3eee5` ground -> `#faf7f2` opened detail sheet (crowned with a `4px` `#a89474` bar) -> `#ece5d8` Taxi Pass block instead of inverting into harsh dark slabs.
+**The Light Paper-on-Stone Layering Rule.** Layer surfaces cleanly from `#f3eee5` ground -> `#faf7f2` opened detail sheet (crowned with a `4px` `#a89474` bar) -> `#ece5d8` Taxi Pass block and photo matting instead of inverting into harsh dark slabs.
 
-**The Single Palette Token Compliance Rule.** Restrict every CSS and Tailwind color literal across `app/` and `components/` strictly to the 8 tokens declared in YAML frontmatter (`#faf7f2`, `#f3eee5`, `#ece5d8`, `#e2dacb`, `#a89474`, `#2c2824`, `#3b352f`, `#6e6256`).
+**The Single Palette Token Compliance Rule.** Restrict every CSS and Tailwind color literal across `app/` and `components/` strictly to the 13 tokens declared in YAML frontmatter (8 base tokens + 5 mineral category accents).
 
 ## Typography
 
-**Display & Numeral Font:** `Marcellus` (chiseled Roman serif for `SHOTSHOT MAP`, detail venue titles, and `01`–`19` numerals)
-**Technical UI & Meta Font:** `Libre Franklin` (`400..700`, tracked labels, tabular indices, pills, and mode links)
-**Korean & Body Font:** `Noto Sans KR` (`400, 500, 700` for body descriptions and bilingual venue titles)
+**Display & Numeral Font:** `Marcellus` (chiseled Roman serif reserved strictly for `SHOTSHOT MAP`, `22px` opened detail/route/modal `h2` titles, and `01`–`19` hang-line numerals)
+**Technical UI & Meta Font:** `Libre Franklin` (`400..700` for `18px` venue/stop/subsection `h3` headings, tracked `11px` labels, Tier-A/B pills, tabular indices, and mode links)
+**Korean & Body Font:** `Noto Sans KR` (`400, 500, 700` for `<= 68ch` body descriptions, `15px` bilingual subtitles, and Korean Taxi Pass display)
 
 ### Hierarchy
-- **Display** (`400`, `32px`, `1.05`, `0.02em`): Centered `SHOTSHOT MAP` chiseled wordmark and fullscreen Korean taxi display card.
-- **Title** (`400`, `22px`, `1.25`, `0em`): Selected venue or route title inside `#faf7f2` detail sheets.
-- **Headline** (`600`, `18px`, `1.4`, `-0.01em`): Venue titles and `Marcellus` `18px` numerals (`01`–`19`).
-- **Body** (`400`, `15px`, `1.6`, `0em`): Descriptions, Korean subtitles, search input, and spec values.
-- **Meta** (`500`, `13px`, `1.5`, `0.02em`): Natural-case shutter CTA pills (`Naver Map ↗`) and `tabular-nums` metadata strips.
-- **Micro** (`600`, `11px`, `1.4`, `0.06em`): Mode links, category icons/pills, `Reset map` / `Full route`, custom attribution pill, `01 / 19` counter, and footer.
+- **Display** (`400`, `32px`, `1.05`, `0.02em`): Centered `SHOTSHOT MAP` chiseled wordmark (`lg:`) and fullscreen Korean taxi display card (`Noto Sans KR` bold `lang="ko"`).
+- **Title** (`400`, `22px`, `1.25`, `0em`): Primary opened venue, route, or modal title inside `#faf7f2` sheets (`text-balance`), plus inline Korean Taxi Pass title.
+- **Headline** (`600`, `18px`, `1.35`, `-0.01em`): Venue titles, mobile map preview titles, route stops, and intra-sheet Pilot CTA subsection `<h3>` headings in `Libre Franklin`; paired with `18px` `Marcellus` numerals (`01`–`19`).
+- **Body** (`400`, `15px`, `1.6`, `0em`): Editorial descriptions (`max-w-[68ch]`), bilingual subtitles (`font-medium` across both list and detail views), compact route selector titles, search input, and spec values.
+- **Meta** (`600`, `13px`, `1.4`, `0.02em`): **Tier-A Action Capsules** (`Naver Map ↗`, `Google Maps ↗`, `Reset filters`, Pilot inquiry CTA) in natural Title/Sentence Case with `px-5 py-2`, plus `tabular-nums` hours/area strips.
+- **Micro** (`600`, `11px`, `1.4`, `0.06em`): **Tier-B Utility & Navigation Capsules** in tracked uppercase (`ALL 19`, `BOXING 10`, `PREV`, `NEXT`, `CLOSE`, `COPY KOREAN`, `LARGE CARD`, `VIEW DETAILS`, `NAVER MAP ↗`, `01 / 19`), and natural-case map chrome (`Reset map`, `Full route`, `© OpenFreeMap · © OpenStreetMap`).
 
 ## Layout & Shapes
 
-4-tier responsive margins (`3.5%` mobile, `2.5%` tablet/desktop) anchored by a `#e2dacb` 3-Zone Header + `.arch-divider`:
-- **Mobile (`< 768px`):** Compact `22px` title header + 3-way `Split | Map | List` view toggle (`Split` places a non-sticky `228px` panoramic map above 1-row horizontal category pills and compact `line-clamp-2` rows; `Map` expands the map with an inline pin preview bar; `List` unlocks full-screen browsing).
-- **Tablet Portrait (`768px–1023px`):** Non-sticky panoramic `340px` map (`~2.2:1`) above a single-row filter+search toolbar and a **2-column** venue/stop grid (`md:grid-cols-2`).
-- **Tablet Landscape (`1024px–1279px`):** `42% / 58%` side-by-side split with capped sticky map (`lg:max-h-[780px]`) paired with a spacious **1-column** hang-line list (`lg:grid-cols-1`).
+4-tier responsive margins (`3.5%` mobile, `2.5%` tablet/desktop) anchored by a `#e2dacb` Single-Row Symmetrical Header + `.arch-divider`:
+- **Mobile (`< 768px`):** Single-row `53px` header (`[← Studio]` `28px` + `[Pin | Route]` icon capsule on left; `18px` `SHOTSHOT MAP` centered; `[KR/EN]` + next-target view-cycling icon on right showing the icon of the next view in `split -> map -> list`). `Split` places a non-sticky `228px` panoramic map above 1-row horizontal category pills and compact `line-clamp-2` rows; `Map` expands the map (`58dvh`) with an inline pin preview card; `List` hides the map for full-screen browsing.
+- **Tablet Portrait (`768px–1023px`):** Non-sticky panoramic `340px` map (`~2.2:1`) above a single-row filter+search toolbar, full text `SPOTS` / `ROUTES` nav + next-target view cycling icon, and a **2-column** venue/stop grid (`md:grid-cols-2`).
+- **Tablet Landscape (`1024px–1279px`):** `42% / 58%` side-by-side split with capped sticky map (`lg:max-h-[780px]`) paired with stacked filter+search and a spacious **1-column** hang-line list (`lg:grid-cols-1`).
 - **Desktop (`>= 1280px`):** `44% / 56%` split with sticky map and **2-column** editorial index (`xl:grid-cols-2`).
 
 Structural panels keep `0px` corners; interactive pills, route stop capsules, steppers, and `36×36px` map pins round to `9999px`.
 
 ## Components
 
-- **Custom Duotone Category Icons (`CategoryStampIcon.tsx`):** `gym` (horizontal dumbbell), `boxing` (front-thumb glove), `sauna` (steaming bath tub `♨`), `badminton` (flared shuttlecock), `photo-spot` (retro camera), shaded in `35%` `#a89474` fill + `1.8px` `#2c2824` stroke.
-- **Map Chrome (`MapCanvas.tsx`):** Crosshair `Reset map` / `Full route` capsule, bottom-right custom React attribution capsule (`© OpenFreeMap · © OpenStreetMap` / `© CARTO`), circular `36×36px` Spots pins, and side-by-side `[icon + 01]` route capsules.
-- **Warm Alabaster Detail Sheet (`PlaceDetailView.tsx`):** `#faf7f2` panel with `#a89474` top rule, `120px | 1fr` spec table (`#6e6256` keys), `#ece5d8` Korean Door / Taxi Pass, and Sandstone `Naver Map ↗` CTA.
+- **Custom Mineral-Tinted Category Icons (`CategoryStampIcon.tsx`):** `gym` (slate-steel `#637f91` dumbbell), `boxing` (terracotta `#c96a56` glove), `sauna` (hinoki amber `#cc8a48` steaming tub `♨`), `badminton` (court-sage `#6d8f69` shuttlecock), `photo-spot` (dusty-plum `#8c7298` camera) with `#2c2824` `1.8px` strokes.
+- **Map Chrome (`MapCanvas.tsx`):** Crosshair `Reset map` / `Full route` capsule, bottom-right custom React attribution capsule (`© OpenFreeMap · © OpenStreetMap` / `© CARTO`), circular `36×36px` Spots pins highlighting with category accent rings, and side-by-side `[icon + 01]` route capsules.
+- **Warm Alabaster Detail Sheet & Lightbox (`PlaceDetailView.tsx`):** `#faf7f2` panel with `#a89474` top rule, uncropped `object-contain` Google Maps photo stage on `#ece5d8` matting + `3`-thumbnail strip + portaled fullscreen lightbox (`Escape` / arrow keys / backdrop click), `120px | 1fr` spec table (`#6e6256` keys), `#ece5d8` Korean Door / Taxi Pass, Sandstone `Naver Map ↗` CTA, and `18px` Pilot CTA subsection.
 
 ## Do's and Don'ts
 
 ### Do:
 - **Do** keep all detail panels and CTAs on light `#faf7f2` / `#ece5d8` paper surfaces bordered by `#2c2824` and `#a89474`.
-- **Do** use human-friendly map button copy (`Reset map` / `Full route`, `지도 초기화` / `코스 한눈에`).
+- **Do** preserve strict font-family & tier boundaries: `Marcellus` for display/`22px` titles/`01`–`19` numerals, `Libre Franklin` for `18px` venue/subsection headlines and UI pills, natural case on `13px` Tier-A buttons, tracked uppercase on `11px` Tier-B micro pills.
 - **Do** render custom React map attribution rather than MapLibre's compact toggle control.
 
 ### Don't:
-- **Don't** render dark `#2c2824` card slabs, overlay small corner number circles onto map pin icons, or leave undeclared colors outside the 8 tokens.
+- **Don't** render dark `#2c2824` card slabs, use `Marcellus` on `18px` venue titles, nest `22px` CTA headings inside `22px` detail sheets, or leave undeclared colors outside the 13 tokens.
 - **Don't** violate the 6 font-size steps (`32px`, `22px`, `18px`, `15px`, `13px`, `11px`).

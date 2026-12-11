@@ -10,6 +10,11 @@
   --color-timber: #2c2824;
   --color-umber: #3b352f;
   --color-umbrage-muted: #6e6256;
+  --accent-boxing: #c96a56;
+  --accent-gym: #637f91;
+  --accent-sauna: #cc8a48;
+  --accent-badminton: #6d8f69;
+  --accent-photo: #8c7298;
   --selection-color: #a89474;
 }
 
@@ -51,11 +56,6 @@
 }
 
 .wayfinding-focus:focus-visible {
-  outline: 2px solid #2c2824;
-  outline-offset: 2px;
-}
-
-.wayfinding-focus-light:focus-visible {
   outline: 2px solid #2c2824;
   outline-offset: 2px;
 }
@@ -143,42 +143,13 @@
   transform: scaleY(1);
 }
 
-.shutter-pill-light {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  transition: color 0.22s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.shutter-pill-light::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background-color: #a89474;
-  transform: scaleY(0);
-  transform-origin: bottom;
-  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.shutter-pill-light:hover,
-.shutter-pill-light:focus-visible {
-  color: #2c2824;
-}
-
-.shutter-pill-light:hover::before,
-.shutter-pill-light:focus-visible::before {
-  transform: scaleY(1);
-}
-
 .shutter-arrow {
   display: inline-block;
   transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .shutter-pill:hover .shutter-arrow,
-.shutter-pill-sand:hover .shutter-arrow,
-.shutter-pill-light:hover .shutter-arrow {
+.shutter-pill-sand:hover .shutter-arrow {
   transform: translate(2px, -2px);
 }
 
@@ -316,7 +287,6 @@
 
   .shutter-pill::before,
   .shutter-pill-sand::before,
-  .shutter-pill-light::before,
   .entry-rule-sweep::after,
   .drawer-grid {
     transition-duration: 0.01ms !important;

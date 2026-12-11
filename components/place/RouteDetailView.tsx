@@ -123,18 +123,18 @@ export function RouteDetailView({
                   type="button"
                   onClick={() => onSelectRoute(route)}
                   aria-pressed={isSelected}
-                  className={`wayfinding-focus grid cursor-pointer grid-cols-[28px_1fr] gap-x-2 p-3.5 text-left transition-colors ${
+                  className={`wayfinding-focus grid cursor-pointer grid-cols-[32px_1fr] gap-x-2 p-3.5 text-left transition-colors ${
                     isSelected
                       ? 'border-2 border-[#2c2824] border-t-4 border-t-[#a89474] bg-[#faf7f2] text-[#2c2824]'
                       : 'border border-[#2c2824]/35 bg-[#f3eee5] text-[#2c2824] hover:border-[#2c2824] hover:bg-[#faf7f2]'
                   }`}
                 >
-                  <span className="font-serif-display tabular-nums text-[15px] text-[#3b352f]">
+                  <span className="font-serif-display tabular-nums text-[18px] font-normal leading-[1.2] text-[#2c2824]">
                     {numLabel}
                   </span>
                   <div className="min-w-0">
                     <div className="flex items-start justify-between gap-2">
-                      <span className="font-grotesque min-w-0 text-[15px] font-semibold leading-[1.35]">
+                      <span className="font-grotesque min-w-0 text-balance text-[15px] font-semibold leading-[1.35]">
                         {lang === 'kr' && route.titleKo ? route.titleKo : route.titleEn}
                       </span>
                       <span
@@ -161,7 +161,7 @@ export function RouteDetailView({
       {/* Active Route Header */}
       <div className="border-t border-[#2c2824]/40 pt-4">
         <div className="flex flex-wrap items-start justify-between gap-2.5">
-          <h2 className="font-serif-display min-w-0 text-[22px] font-normal leading-[1.25] text-[#2c2824]">
+          <h2 className="font-serif-display min-w-0 text-balance text-[22px] font-normal leading-[1.25] text-[#2c2824]">
             {lang === 'kr' && activeRoute.titleKo
               ? activeRoute.titleKo
               : activeRoute.titleEn}
@@ -171,7 +171,7 @@ export function RouteDetailView({
           </span>
         </div>
 
-        <p className="mt-2 text-[15px] leading-[1.6] text-[#2c2824]">
+        <p className="mt-2 max-w-[68ch] text-[15px] leading-[1.6] text-[#2c2824]">
           {activeRoute.summaryEn}
         </p>
 
@@ -224,7 +224,7 @@ export function RouteDetailView({
                 <div className="min-w-0">
                   <div className="flex items-start justify-between gap-2.5">
                     <h3
-                      className={`font-grotesque min-w-0 text-[18px] font-semibold leading-[1.35] tracking-[-0.01em] text-[#2c2824] ${
+                      className={`font-grotesque min-w-0 text-balance text-[18px] font-semibold leading-[1.35] tracking-[-0.01em] text-[#2c2824] ${
                         isSelected ? 'underline decoration-2 underline-offset-4' : ''
                       }`}
                     >
@@ -269,10 +269,10 @@ export function RouteDetailView({
 
       {ENABLE_SERVICE_CTA && routeCta?.enabled ? (
         <div className="border-[1.5px] border-[#2c2824] border-t-4 border-t-[#a89474] bg-[#faf7f2] p-5 text-[#2c2824]">
-          <p className="font-serif-display text-[22px] font-normal leading-[1.25] text-[#2c2824]">
+          <h3 className="font-grotesque text-balance text-[18px] font-semibold leading-[1.35] text-[#2c2824]">
             {routeCta.headline}
-          </p>
-          <p className="mt-2 text-[15px] leading-[1.6] text-[#3b352f]">
+          </h3>
+          <p className="mt-1.5 max-w-[65ch] text-[15px] leading-[1.6] text-[#3b352f]">
             {routeCta.description}
           </p>
           <button

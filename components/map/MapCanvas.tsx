@@ -231,7 +231,7 @@ export function MapCanvas({
       const circle = document.createElement('span');
       circle.setAttribute('data-pin-circle', 'true');
       circle.className =
-        'relative flex h-9 w-9 items-center justify-center rounded-full border-[1.5px] border-[#2c2824] bg-[#faf7f2] text-[#2c2824] transition-all duration-150 group-hover:bg-[#a89474]';
+        'relative flex h-9 w-9 items-center justify-center rounded-full border-[1.5px] border-[#2c2824] bg-[#faf7f2] text-[#2c2824] transition-[transform,background-color,border-color] duration-150 group-hover:bg-[#a89474]';
       circle.innerHTML = getCategoryPinSvgMarkup(place.category, 20);
 
       const label = document.createElement('span');
@@ -305,7 +305,7 @@ export function MapCanvas({
         const capsule = document.createElement('span');
         capsule.setAttribute('data-pin-circle', 'true');
         capsule.className =
-          'font-grotesque tabular-nums inline-flex h-8 items-center gap-1 rounded-full border-[1.5px] border-[#2c2824] px-2.5 text-[11px] font-semibold leading-none transition-all duration-150';
+          'font-grotesque tabular-nums inline-flex h-8 items-center gap-1 rounded-full border-[1.5px] border-[#2c2824] px-2.5 text-[11px] font-semibold leading-none transition-[transform,background-color,border-color] duration-150';
         capsule.innerHTML = `${getCategoryPinSvgMarkup(stop.category ?? 'photo-spot', 15)}<span>${stopNum}</span>`;
 
         btn.appendChild(label);

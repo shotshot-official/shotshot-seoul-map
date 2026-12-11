@@ -116,8 +116,8 @@ export function CategoryFilterBar({
             onChange={(event) => onSearchChange(event.target.value)}
             placeholder={
               lang === 'kr'
-                ? '장소명, 홍대, 복싱...'
-                : 'Search venue, area, 로마짐'
+                ? '장소명, 홍대, 복싱…'
+                : 'Search venue, area, 로마짐…'
             }
             aria-label="Search Seoul places"
             className="wayfinding-focus w-full rounded-none border-0 border-b-[1.5px] border-[#2c2824]/50 bg-transparent py-1 pr-14 text-[15px] text-[#2c2824] placeholder:text-[#3b352f] focus:border-[#2c2824] focus:outline-none md:py-1.5"

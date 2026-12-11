@@ -9,9 +9,12 @@ const MapExplorerShell = dynamic(
   {
     ssr: false,
     loading: () => (
-      <div className="flex min-h-[100dvh] w-full items-center justify-center bg-[#f3eee5] px-4 text-[#2c2824]">
+      <div className="flex min-h-[100dvh] w-full flex-col items-center justify-center bg-[#f3eee5] px-4 text-[#2c2824]">
         <p className="font-serif-display text-[22px] font-normal tracking-[0.02em]">
-          SHOTSHOT MAP — LOADING SEOUL SPOTS...
+          SHOTSHOT MAP
+        </p>
+        <p className="font-grotesque mt-1.5 text-[11px] font-semibold tracking-[0.06em] text-[#6e6256]">
+          LOADING SEOUL ATLAS…
         </p>
       </div>
     ),

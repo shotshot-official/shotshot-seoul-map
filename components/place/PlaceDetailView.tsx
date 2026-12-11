@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { CATEGORY_META, ENABLE_SERVICE_CTA } from '@/lib/map-config';
 import type { ServiceCtaConfig, ShotshotPlace } from '@/types/place';
 import { CategoryStampIcon } from '../map/CategoryStampIcon';
@@ -29,12 +30,46 @@ export function PlaceDetailView({
 }: PlaceDetailViewProps) {
   const meta = CATEGORY_META[place.category];
   const [photoIndex, setPhotoIndex] = useState(0);
+  const [showPhotoLightbox, setShowPhotoLightbox] = useState(false);
   const [copiedKorean, setCopiedKorean] = useState(false);
   const [showLargeKoreanCard, setShowLargeKoreanCard] = useState(false);
 
   useEffect(() => {
     setPhotoIndex(0);
+    setShowPhotoLightbox(false);
   }, [place.id]);
+
+  useEffect(() => {
+    if (!showPhotoLightbox && !showLargeKoreanCard) {
+      return;
+    }
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        if (showPhotoLightbox) {
+          setShowPhotoLightbox(false);
+        } else if (showLargeKoreanCard) {
+          setShowLargeKoreanCard(false);
+        }
+        return;
+      }
+
+      if (showPhotoLightbox && place.photos.length > 1) {
+        if (event.key === 'ArrowLeft') {
+          event.preventDefault();
+          setPhotoIndex(
+            (prev) => (prev - 1 + place.photos.length) % place.photos.length,
+          );
+        } else if (event.key === 'ArrowRight') {
+          event.preventDefault();
+          setPhotoIndex((prev) => (prev + 1) % place.photos.length);
+        }
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [place.photos.length, showLargeKoreanCard, showPhotoLightbox]);
 
   const safePhotoIndex =
     place.photos.length > 0 ? photoIndex % place.photos.length : 0;
@@ -109,17 +144,23 @@ export function PlaceDetailView({
         </div>
       </div>
 
-      {/* Real Google Maps Photo Gallery (shown on venue selection) */}
+      {/* Real Google Maps Photo Gallery (shown on venue selection, uncropped object-contain) */}
       {activePhoto ? (
         <div className="mt-4 border-b border-[#2c2824]/20 pb-4">
-          <div className="relative aspect-[16/10] w-full overflow-hidden border border-[#2c2824]/40 bg-[#ece5d8]">
+          <button
+            type="button"
+            onClick={() => setShowPhotoLightbox(true)}
+            aria-label="Enlarge venue photo"
+            className="wayfinding-focus relative flex max-h-[380px] min-h-[220px] w-full cursor-zoom-in items-center justify-center overflow-hidden border border-[#2c2824]/40 bg-[#ece5d8] p-0 sm:max-h-[430px]"
+          >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={activePhoto.url}
               alt={activePhoto.alt}
-              className="h-full w-full object-cover"
+              decoding="async"
+              className="max-h-[380px] w-full object-contain sm:max-h-[430px]"
             />
-          </div>
+          </button>
 
           <div className="mt-2 flex items-center justify-between gap-2 text-[11px] font-semibold tracking-[0.06em] text-[#6e6256]">
             <span className="tabular-nums">
@@ -137,18 +178,18 @@ export function PlaceDetailView({
                         place.photos.length,
                     )
                   }
-                  className="wayfinding-focus cursor-pointer rounded-full border border-[#2c2824]/45 bg-[#faf7f2] px-2.5 py-0.5 text-[11px] font-semibold text-[#2c2824] hover:bg-[#e2dacb]"
+                  className="wayfinding-focus font-grotesque cursor-pointer rounded-full border border-[#2c2824]/45 bg-[#faf7f2] px-2.5 py-0.5 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] hover:bg-[#e2dacb]"
                 >
-                  PREV
+                  {lang === 'kr' ? '이전' : 'PREV'}
                 </button>
                 <button
                   type="button"
                   onClick={() =>
                     setPhotoIndex((safePhotoIndex + 1) % place.photos.length)
                   }
-                  className="wayfinding-focus cursor-pointer rounded-full border border-[#2c2824]/45 bg-[#faf7f2] px-2.5 py-0.5 text-[11px] font-semibold text-[#2c2824] hover:bg-[#e2dacb]"
+                  className="wayfinding-focus font-grotesque cursor-pointer rounded-full border border-[#2c2824]/45 bg-[#faf7f2] px-2.5 py-0.5 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] hover:bg-[#e2dacb]"
                 >
-                  NEXT
+                  {lang === 'kr' ? '다음' : 'NEXT'}
                 </button>
               </div>
             ) : null}
@@ -179,6 +220,8 @@ export function PlaceDetailView({
                     <img
                       src={photo.url}
                       alt={photo.alt}
+                      loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-cover"
                     />
                   </button>
@@ -191,16 +234,16 @@ export function PlaceDetailView({
 
       {/* Title & Editorial Copy */}
       <div className="mt-4">
-        <h2 className="font-serif-display text-[22px] font-normal leading-[1.25] text-[#2c2824]">
+        <h2 className="font-serif-display text-balance text-[22px] font-normal leading-[1.25] text-[#2c2824]">
           {lang === 'kr' && place.nameKo ? place.nameKo : place.nameEn}
         </h2>
         {place.nameKo ? (
-          <p className="mt-1 text-[13px] font-medium text-[#3b352f]">
+          <p className="mt-1 text-[15px] font-medium leading-[1.45] text-[#3b352f]">
             {lang === 'kr' ? place.nameEn : place.nameKo}
           </p>
         ) : null}
 
-        <p className="mt-3 text-[15px] font-normal leading-[1.6] text-[#2c2824]">
+        <p className="mt-3 max-w-[68ch] text-[15px] font-normal leading-[1.65] text-[#2c2824]">
           {place.editorialBodyEn ?? place.summaryEn}
         </p>
 
@@ -265,7 +308,7 @@ export function PlaceDetailView({
             <p className="font-grotesque text-[11px] font-semibold tracking-[0.06em] text-[#6e6256]">
               FACILITIES
             </p>
-            <p className="min-w-0">{place.attributes.facilitiesSummary}</p>
+            <p className="min-w-0 max-w-[68ch]">{place.attributes.facilitiesSummary}</p>
           </div>
         ) : null}
 
@@ -274,7 +317,7 @@ export function PlaceDetailView({
             <p className="font-grotesque text-[11px] font-semibold tracking-[0.06em] text-[#6e6256]">
               VISITOR NOTES
             </p>
-            <div className="min-w-0 space-y-1">
+            <div className="min-w-0 max-w-[68ch] space-y-1">
               {place.foreignLanguageNote ? <p>{place.foreignLanguageNote}</p> : null}
               {place.howToJoin ? <p>{place.howToJoin}</p> : null}
             </div>
@@ -311,7 +354,10 @@ export function PlaceDetailView({
         <p className="font-grotesque text-[11px] font-semibold tracking-[0.06em] text-[#6e6256]">
           KOREAN DOOR / TAXI PASS
         </p>
-        <p className="mt-1 text-[18px] font-semibold leading-[1.4] text-[#2c2824]">
+        <p
+          lang={place.nameKo ? 'ko' : undefined}
+          className="mt-1 text-[22px] font-bold leading-[1.3] text-[#2c2824]"
+        >
           {place.nameKo ?? place.nameEn}
         </p>
         {place.attributes.locationText ? (
@@ -369,10 +415,10 @@ export function PlaceDetailView({
       {/* Optional Pilot CTA */}
       {ENABLE_SERVICE_CTA && place.serviceCta?.enabled ? (
         <div className="mt-5 border-t border-[#2c2824]/20 pt-4">
-          <p className="text-[15px] font-medium text-[#2c2824]">
+          <h3 className="font-grotesque text-balance text-[18px] font-semibold leading-[1.35] text-[#2c2824]">
             {place.serviceCta.headline}
-          </p>
-          <p className="mt-1 text-[13px] leading-[1.6] text-[#3b352f]">
+          </h3>
+          <p className="mt-1.5 max-w-[65ch] text-[15px] leading-[1.6] text-[#3b352f]">
             {place.serviceCta.description}
           </p>
           <button
@@ -381,49 +427,131 @@ export function PlaceDetailView({
               place.serviceCta &&
               onOpenPilotModal(place.serviceCta, place.nameEn)
             }
-            className="wayfinding-focus font-grotesque shutter-pill mt-3 inline-flex cursor-pointer items-center rounded-full border border-[#2c2824] bg-[#e2dacb] px-4 py-1.5 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]"
+            className="wayfinding-focus font-grotesque shutter-pill mt-3.5 inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#2c2824] bg-[#faf7f2] px-5 py-2 text-[13px] font-semibold leading-none tracking-[0.02em] text-[#2c2824]"
           >
-            {place.serviceCta.ctaLabel.toUpperCase()}
+            <span>{place.serviceCta.ctaLabel}</span>
+            <span className="shutter-arrow" aria-hidden="true">
+              ↗
+            </span>
           </button>
         </div>
       ) : null}
 
-      {/* Fullscreen Korean Display Modal */}
-      {showLargeKoreanCard ? (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#2c2824]/45 p-4"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Large Korean wayfinding card"
-        >
-          <div className="w-full max-w-md border-2 border-[#2c2824] bg-[#faf7f2] p-6 text-[#2c2824]">
-            <div className="flex items-center justify-between gap-2 border-b border-[#2c2824]/30 pb-3">
-              <span className="font-grotesque text-[11px] font-semibold tracking-[0.06em] text-[#6e6256]">
-                SHOW TO TAXI / ENTRANCE DESK
-              </span>
-              <button
-                type="button"
-                onClick={() => setShowLargeKoreanCard(false)}
-                className="wayfinding-focus font-grotesque shutter-pill cursor-pointer rounded-full border border-[#2c2824] bg-[#e2dacb] px-3.5 py-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]"
+      {/* Fullscreen Uncropped Photo Lightbox (portaled to body to escape spot-stagger transform) */}
+      {showPhotoLightbox && activePhoto && typeof document !== 'undefined'
+        ? createPortal(
+            <div
+              className="fixed inset-0 z-50 flex flex-col items-center justify-center overscroll-contain bg-[#2c2824]/85 p-4"
+              role="dialog"
+              aria-modal="true"
+              aria-label="Expanded venue photo"
+              onClick={() => setShowPhotoLightbox(false)}
+            >
+              <div
+                className="mb-3 flex w-full max-w-4xl items-center justify-between gap-2 text-[#faf7f2]"
+                onClick={(event) => event.stopPropagation()}
               >
-                CLOSE
-              </button>
-            </div>
+                <span className="font-grotesque tabular-nums text-[11px] font-semibold tracking-[0.06em]">
+                  {String(safePhotoIndex + 1).padStart(2, '0')} /{' '}
+                  {String(place.photos.length).padStart(2, '0')} ·{' '}
+                  {lang === 'kr' && place.nameKo ? place.nameKo : place.nameEn}
+                </span>
+                <div className="flex items-center gap-2">
+                  {place.photos.length > 1 ? (
+                    <>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setPhotoIndex(
+                            (safePhotoIndex - 1 + place.photos.length) %
+                              place.photos.length,
+                          )
+                        }
+                        className="wayfinding-focus font-grotesque cursor-pointer rounded-full border border-[#faf7f2]/50 bg-[#faf7f2] px-3 py-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] hover:bg-[#e2dacb]"
+                      >
+                        {lang === 'kr' ? '이전' : 'PREV'}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setPhotoIndex((safePhotoIndex + 1) % place.photos.length)
+                        }
+                        className="wayfinding-focus font-grotesque cursor-pointer rounded-full border border-[#faf7f2]/50 bg-[#faf7f2] px-3 py-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824] hover:bg-[#e2dacb]"
+                      >
+                        {lang === 'kr' ? '다음' : 'NEXT'}
+                      </button>
+                    </>
+                  ) : null}
+                  <button
+                    type="button"
+                    onClick={() => setShowPhotoLightbox(false)}
+                    className="wayfinding-focus font-grotesque shutter-pill cursor-pointer rounded-full border border-[#2c2824] bg-[#e2dacb] px-3.5 py-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]"
+                  >
+                    {lang === 'kr' ? '닫기' : 'CLOSE'}
+                  </button>
+                </div>
+              </div>
 
-            <p className="mt-6 text-[32px] font-bold leading-[1.2] text-[#2c2824]">
-              {place.nameKo ?? place.nameEn}
-            </p>
-            <p className="mt-2 text-[15px] font-medium text-[#3b352f]">
-              {place.nameEn}
-            </p>
-            {place.attributes.locationText ? (
-              <p className="mt-4 border-t border-[#2c2824]/40 pt-3 text-[15px] leading-[1.6]">
-                at {place.attributes.locationText}
-              </p>
-            ) : null}
-          </div>
-        </div>
-      ) : null}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={activePhoto.url}
+                alt={activePhoto.alt}
+                onClick={(event) => event.stopPropagation()}
+                className="max-h-[82dvh] max-w-full border border-[#faf7f2]/40 object-contain"
+              />
+            </div>,
+            document.body,
+          )
+        : null}
+
+      {/* Fullscreen Korean Display Modal (portaled to body) */}
+      {showLargeKoreanCard && typeof document !== 'undefined'
+        ? createPortal(
+            <div
+              className="fixed inset-0 z-50 flex items-center justify-center overscroll-contain bg-[#2c2824]/45 p-4"
+              role="dialog"
+              aria-modal="true"
+              aria-label="Large Korean wayfinding card"
+              onClick={() => setShowLargeKoreanCard(false)}
+            >
+              <div
+                className="w-full max-w-md border-2 border-[#2c2824] border-t-4 border-t-[#a89474] bg-[#faf7f2] p-6 text-[#2c2824]"
+                onClick={(event) => event.stopPropagation()}
+              >
+                <div className="flex items-center justify-between gap-2 border-b border-[#2c2824]/30 pb-3">
+                  <span className="font-grotesque text-[11px] font-semibold tracking-[0.06em] text-[#6e6256]">
+                    {lang === 'kr'
+                      ? '택시 · 입구 제시용 화면'
+                      : 'SHOW TO TAXI / ENTRANCE DESK'}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setShowLargeKoreanCard(false)}
+                    className="wayfinding-focus font-grotesque shutter-pill cursor-pointer rounded-full border border-[#2c2824] bg-[#e2dacb] px-3.5 py-1 text-[11px] font-semibold tracking-[0.06em] text-[#2c2824]"
+                  >
+                    {lang === 'kr' ? '닫기' : 'CLOSE'}
+                  </button>
+                </div>
+
+                <p
+                  lang={place.nameKo ? 'ko' : undefined}
+                  className="mt-6 text-[32px] font-bold leading-[1.2] text-[#2c2824]"
+                >
+                  {place.nameKo ?? place.nameEn}
+                </p>
+                <p className="mt-2 text-[15px] font-medium leading-[1.45] text-[#3b352f]">
+                  {place.nameEn}
+                </p>
+                {place.attributes.locationText ? (
+                  <p className="mt-4 border-t border-[#2c2824]/40 pt-3 text-[15px] leading-[1.6]">
+                    at {place.attributes.locationText}
+                  </p>
+                ) : null}
+              </div>
+            </div>,
+            document.body,
+          )
+        : null}
     </section>
   );
 }

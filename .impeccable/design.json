@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T01:15:00+09:00",
+  "generatedAt": "2026-12-11T19:35:00+09:00",
   "title": "Design System: Shotshot Map",
   "extensions": {
     "colorMeta": {
@@ -272,30 +272,30 @@
     "northStar": "The Warm Alabaster, Sandstone & Timber Architectural Atlas",
     "overview": "Shotshot Map adapts the warm earthy harmony of alabaster paper (#faf7f2), natural parchment (#f3eee5), soft travertine (#ece5d8), stone band (#e2dacb), sandstone ochre (#a89474), and charred timber ink (#2c2824) inspired by sondaven.com/en—refined as a uniformly warm, calm daylight exploration surface with high contrast across bilingual venue lists and extensible multi-theme routes (Photo Walk, Sport & Sauna, etc.).",
     "keyCharacteristics": [
-      "Cohesive warm paper-and-stone palette (#faf7f2 alabaster sheets/pins, #f3eee5 spots parchment, #ece5d8 routes travertine, #e2dacb stone header/drawer, #a89474 active pills/accents, #2c2824 ink & rules)",
+      "Cohesive 13-token palette (#faf7f2 alabaster sheets/pins, #f3eee5 spots parchment, #ece5d8 routes/matting, #e2dacb stone header/drawer, #a89474 active pills/accents, #2c2824 ink, plus 5 mineral category accents)",
       "Natural map chrome: Reset map / Full route crosshair pill (#faf7f2), custom non-breaking bottom-right React attribution capsule, and #faf7f2 live telemetry pill",
-      "Instant-recognition soft-duotone category icons (CategoryStampIcon): dumbbell (gym), plump front-thumb boxing glove (boxing), steaming bath tub (sauna), angled shuttlecock (badminton), retro camera (photo-spot)",
-      "Clean 36px Spots pins displaying the icon alone (callouts show 01 · Name on hover/selection) and side-by-side [icon + 01] route stop capsules"
+      "Mineral-tinted category icons (CategoryStampIcon): slate-steel dumbbell (gym), terracotta boxing glove (boxing), hinoki-amber steaming bath tub (sauna), court-sage shuttlecock (badminton), dusty-plum retro camera (photo-spot)",
+      "Single-row symmetrical mobile header with icon-only nav/language controls and a single next-target view-cycling button (split -> map -> list), plus uncropped object-contain Google Maps photo gallery and portaled lightbox"
     ],
     "rules": [
       {
         "name": "The Light Paper-on-Stone Layering Rule",
-        "body": "Layer surfaces cleanly from #f3eee5 ground -> #faf7f2 opened detail sheet (crowned with a 4px #a89474 bar) -> #ece5d8 Taxi Pass block instead of inverting into harsh dark slabs.",
+        "body": "Layer surfaces cleanly from #f3eee5 ground -> #faf7f2 opened detail sheet (crowned with a 4px #a89474 bar) -> #ece5d8 Taxi Pass block and photo matting instead of inverting into harsh dark slabs.",
         "section": "colors"
       },
       {
         "name": "The Single Palette Token Compliance Rule",
-        "body": "Restrict every CSS and Tailwind color literal across app/ and components/ strictly to the 8 tokens declared in YAML frontmatter (#faf7f2, #f3eee5, #ece5d8, #e2dacb, #a89474, #2c2824, #3b352f, #6e6256).",
+        "body": "Restrict every CSS and Tailwind color literal across app/ and components/ strictly to the 13 tokens declared in YAML frontmatter (8 base tokens + 5 mineral category accents).",
         "section": "colors"
       }
     ],
     "dos": [
       "Do keep all detail panels and CTAs on light #faf7f2 / #ece5d8 paper surfaces bordered by #2c2824 and #a89474.",
-      "Do use human-friendly map button copy (Reset map / Full route, 지도 초기화 / 코스 한눈에).",
+      "Do keep Marcellus on display/22px sheet titles/01..19 numerals, Libre Franklin on 18px headlines and controls, natural case on 13px Tier-A action pills, and tracked uppercase on 11px Tier-B micro pills.",
       "Do render custom React map attribution rather than MapLibre's compact toggle control."
     ],
     "donts": [
-      "Don't render dark #2c2824 card slabs, overlay small corner number circles onto map pin icons, or leave undeclared colors outside the 8 tokens.",
+      "Don't render dark #2c2824 card slabs, use Marcellus on 18px venue titles, overlay small corner number circles onto map pin icons, or leave undeclared colors outside the 13 tokens.",
       "Don't violate the 6 font-size steps (32px, 22px, 18px, 15px, 13px, 11px)."
     ]
   }

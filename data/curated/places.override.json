@@ -8,27 +8,89 @@
       "beginnerFriendly": true,
       "foreignLanguageNote": "Day pass available at the front desk; show the Korean venue name below when checking in.",
       "howToJoin": "Walk in during staffed hours (06:00–24:00 weekdays, 10:00–20:00 weekends) and request a day pass (일일권).",
-      "tags": ["Day pass", "Spacious racks", "Clean facility"],
+      "tags": [
+        "Day pass",
+        "Spacious racks",
+        "Clean facility"
+      ],
       "serviceCta": {
         "type": "activity-booking",
         "enabled": true,
         "headline": "Need help booking a local day pass or trainer?",
         "description": "We are testing concierge booking support for non-Korean speakers visiting Seoul fitness spots.",
         "ctaLabel": "Request Pilot Booking Help"
-      }
+      },
+      "photos": [
+        {
+          "url": "/images/places/gym-roma-gym-1.jpg",
+          "alt": "Roma Gym venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/gym-roma-gym-2.jpg",
+          "alt": "Roma Gym venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/gym-roma-gym-3.jpg",
+          "alt": "Roma Gym venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "gym-royal-gym-2",
       "areaEn": "Hapjeong · Sangsu",
       "summaryEn": "Value-focused local basement gym near Hapjeong with a wide variety of classic strength machines.",
       "beginnerFriendly": true,
-      "tags": ["Budget day pass", "Classic machines"]
+      "tags": [
+        "Budget day pass",
+        "Classic machines"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/gym-royal-gym-2-1.png",
+          "alt": "Royal Gym 2 venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/gym-royal-gym-2-2.jpg",
+          "alt": "Royal Gym 2 venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/gym-royal-gym-2-3.jpg",
+          "alt": "Royal Gym 2 venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "gym-spoany-city-hall",
       "areaEn": "City Hall · Jung-gu",
       "summaryEn": "Central Seoul chain gym with generous cardio space and multi-branch access options near City Hall Station.",
-      "tags": ["Central Seoul", "Cardio zone", "Chain gym"]
+      "tags": [
+        "Central Seoul",
+        "Cardio zone",
+        "Chain gym"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/gym-spoany-city-hall-1.jpg",
+          "alt": "SpoAny (City hall) venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/gym-spoany-city-hall-2.jpg",
+          "alt": "SpoAny (City hall) venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/gym-spoany-city-hall-3.jpg",
+          "alt": "SpoAny (City hall) venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "gym-spoany-gwanghwamun",
@@ -37,8 +99,31 @@
       "editorialBodyEn": "One of the easiest central branches for travelers staying around Gwanghwamun, Jongno, or Gyeongbokgung. Ideal if you want a late-night or 5 AM cardio and weights session.",
       "beginnerFriendly": true,
       "foreignLanguageNote": "Branch belongs to the nationwide SpoAny chain; day passes are available at the counter.",
-      "tags": ["24h weekdays", "Central Seoul", "Treadmills"],
-      "relatedRouteIds": ["route-gwanghwamun-ikseon-walk"]
+      "tags": [
+        "24h weekdays",
+        "Central Seoul",
+        "Treadmills"
+      ],
+      "relatedRouteIds": [
+        "route-gwanghwamun-ikseon-walk"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/gym-spoany-gwanghwamun-1.jpg",
+          "alt": "SpoAny (Gwanghwamun) venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/gym-spoany-gwanghwamun-2.jpg",
+          "alt": "SpoAny (Gwanghwamun) venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/gym-spoany-gwanghwamun-3.jpg",
+          "alt": "SpoAny (Gwanghwamun) venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "gym-gymbox-fitness-hongdae",
@@ -47,7 +132,28 @@
       "editorialBodyEn": "Standing out in Hongdae for both cleanliness and price-to-space ratio, Gymbox Fitness gives short-term visitors an easy KRW 15,000 drop-in option right inside one of Seoul's busiest neighborhoods.",
       "beginnerFriendly": true,
       "howToJoin": "Head to B1 and ask for a 1-day pass (일일권); bring clean indoor training shoes.",
-      "tags": ["Best value", "Hongdae", "Clean racks"]
+      "tags": [
+        "Best value",
+        "Hongdae",
+        "Clean racks"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/gym-gymbox-fitness-hongdae-1.jpg",
+          "alt": "Gymbox Fitness (Hongdae) venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/gym-gymbox-fitness-hongdae-2.jpg",
+          "alt": "Gymbox Fitness (Hongdae) venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/gym-gymbox-fitness-hongdae-3.jpg",
+          "alt": "Gymbox Fitness (Hongdae) venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "boxing-p-s-boxing-gym",
@@ -57,28 +163,91 @@
       "beginnerFriendly": true,
       "foreignLanguageNote": "Day pass availability and fee are confirmed upon inquiry; bring indoor sneakers and water.",
       "howToJoin": "Visit during weekday hours (06:00–22:00) or inquire ahead about a drop-in coaching session.",
-      "tags": ["Traditional boxing", "Champion coaches", "Weekday only"],
+      "tags": [
+        "Traditional boxing",
+        "Champion coaches",
+        "Weekday only"
+      ],
       "serviceCta": {
         "type": "activity-booking",
         "enabled": true,
         "headline": "Interested in a guided boxing drop-in?",
         "description": "We are piloting foreign-friendly booking coordination with select Seoul boxing gyms.",
         "ctaLabel": "Inquire About Activity Booking"
-      }
+      },
+      "photos": [
+        {
+          "url": "/images/places/boxing-p-s-boxing-gym-1.jpg",
+          "alt": "P.S Boxing Gym venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-p-s-boxing-gym-2.jpg",
+          "alt": "P.S Boxing Gym venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-p-s-boxing-gym-3.jpg",
+          "alt": "P.S Boxing Gym venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "boxing-big-bear-boxing-club",
       "areaEn": "Sinchon · Mapo",
       "summaryEn": "Sinchon boxing club offering structured fitness boxing, glove/towel rentals, and trial sessions.",
       "beginnerFriendly": true,
-      "tags": ["Trial session", "Gear rental", "Sinchon"]
+      "tags": [
+        "Trial session",
+        "Gear rental",
+        "Sinchon"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/boxing-big-bear-boxing-club-1.jpg",
+          "alt": "Big Bear Boxing Club venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-big-bear-boxing-club-2.jpg",
+          "alt": "Big Bear Boxing Club venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-big-bear-boxing-club-3.jpg",
+          "alt": "Big Bear Boxing Club venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "boxing-great-boxing-gym",
       "areaEn": "Mapo · Daeheung",
       "summaryEn": "Local Mapo boxing club welcoming both beginners and experienced boxers for group or personal coaching.",
       "beginnerFriendly": true,
-      "tags": ["Group coaching", "Beginner friendly", "Mapo"]
+      "tags": [
+        "Group coaching",
+        "Beginner friendly",
+        "Mapo"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/boxing-great-boxing-gym-1.jpg",
+          "alt": "Great Boxing Gym venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-great-boxing-gym-2.jpg",
+          "alt": "Great Boxing Gym venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-great-boxing-gym-3.jpg",
+          "alt": "Great Boxing Gym venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "boxing-team-posse-mma-and-boxing",
@@ -88,45 +257,141 @@
       "beginnerFriendly": true,
       "foreignLanguageNote": "English-speaking coaches reported on site; showers available after sessions.",
       "howToJoin": "Inquire ahead for a day pass or trial mitt session (Mon–Fri regular hours; weekend self-training).",
-      "tags": ["English coaching", "MMA & Kickboxing", "Showers"]
+      "tags": [
+        "English coaching",
+        "MMA & Kickboxing",
+        "Showers"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/boxing-team-posse-mma-and-boxing-1.jpg",
+          "alt": "Team Posse MMA&Boxing venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-team-posse-mma-and-boxing-2.jpg",
+          "alt": "Team Posse MMA&Boxing venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-team-posse-mma-and-boxing-3.jpg",
+          "alt": "Team Posse MMA&Boxing venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "boxing-hong-soo-hwan-jr-boxing-gym",
       "areaEn": "Sinchon · Ahyeon",
       "summaryEn": "Boxing gym affiliated with legendary Korean world champion Hong Soo-hwan, open from noon on weekdays.",
-      "tags": ["Heritage boxing", "Group training", "Sinchon"]
+      "tags": [
+        "Heritage boxing",
+        "Group training",
+        "Sinchon"
+      ]
     },
     {
       "id": "boxing-soonyeon-boxing",
       "areaEn": "Sinchon · Mapo",
       "summaryEn": "Long-running traditional boxing gym (est. 1993) with structured morning, afternoon, and evening class slots.",
       "beginnerFriendly": true,
-      "tags": ["Est. 1993", "Scheduled classes", "Traditional"]
+      "tags": [
+        "Est. 1993",
+        "Scheduled classes",
+        "Traditional"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/boxing-soonyeon-boxing-1.jpg",
+          "alt": "Soonyeon Boxing venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-soonyeon-boxing-2.jpg",
+          "alt": "Soonyeon Boxing venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-soonyeon-boxing-3.jpg",
+          "alt": "Soonyeon Boxing venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "boxing-daesung-boxing-gym-hapjeong",
       "areaEn": "Hapjeong · Mapo",
       "summaryEn": "7F Hapjeong boxing gym 3 minutes from Exit 7—also noted as pet-friendly with Wi-Fi and parking.",
-      "tags": ["Hapjeong Station", "Pet-friendly", "Coaching"]
+      "tags": [
+        "Hapjeong Station",
+        "Pet-friendly",
+        "Coaching"
+      ]
     },
     {
       "id": "boxing-ws-boxing-club-hapjeong",
       "areaEn": "Mangwon · Hapjeong",
       "summaryEn": "Neighborhood boxing club 4 minutes from Mangwon Station Exit 1 with afternoon-to-late-night weekday hours.",
-      "tags": ["Mangwon Station", "Evening training", "Local club"]
+      "tags": [
+        "Mangwon Station",
+        "Evening training",
+        "Local club"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/boxing-ws-boxing-club-hapjeong-1.jpg",
+          "alt": "WS Boxing Club Hapjeong venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-ws-boxing-club-hapjeong-2.jpg",
+          "alt": "WS Boxing Club Hapjeong venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-ws-boxing-club-hapjeong-3.jpg",
+          "alt": "WS Boxing Club Hapjeong venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "boxing-shin-jong-hun-national-team-boxing-center-2nd-branch",
       "areaEn": "Hongdae · Yeonnam",
       "summaryEn": "National-team-pedigree boxing center 3 minutes from Hongik Univ. Station Exit 2 with wheelchair-accessible entry.",
-      "tags": ["Hongdae Exit 2", "Group training", "Accessible entry"]
+      "tags": [
+        "Hongdae Exit 2",
+        "Group training",
+        "Accessible entry"
+      ]
     },
     {
       "id": "boxing-extreme-s-hongdae",
       "areaEn": "Hapjeong · Hongdae",
       "summaryEn": "Boxing and fitness training near Hapjeong Exit 3 providing free workout clothes, towels, and Saturday hours.",
       "beginnerFriendly": true,
-      "tags": ["Saturday open", "Free clothes/towels", "Hongdae"]
+      "tags": [
+        "Saturday open",
+        "Free clothes/towels",
+        "Hongdae"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/boxing-extreme-s-hongdae-1.jpg",
+          "alt": "Extreme S Hongdae venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-extreme-s-hongdae-2.jpg",
+          "alt": "Extreme S Hongdae venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/boxing-extreme-s-hongdae-3.jpg",
+          "alt": "Extreme S Hongdae venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "sauna-soopsok-hanbang-land",
@@ -136,14 +401,35 @@
       "beginnerFriendly": true,
       "foreignLanguageNote": "Daytime hours only (06:30–22:00, not overnight). Pay KRW 17,000 entry at the desk and receive locker key + uniform.",
       "howToJoin": "No reservation needed—arrive before evening to enjoy the charcoal kilns and outdoor terrace light.",
-      "tags": ["Charcoal kiln", "Outdoor BBQ", "Traditional snack bar"],
+      "tags": [
+        "Charcoal kiln",
+        "Outdoor BBQ",
+        "Traditional snack bar"
+      ],
       "serviceCta": {
         "type": "snap-photography",
         "enabled": true,
         "headline": "Want great travel photos around Seoul?",
         "description": "Pair local neighborhood exploration with Shotshot's paid snap photography pilot (outdoor streets & heritage spots).",
         "ctaLabel": "Ask About Snap Photography"
-      }
+      },
+      "photos": [
+        {
+          "url": "/images/places/sauna-soopsok-hanbang-land-1.jpg",
+          "alt": "Soopsok Hanbang Land venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/sauna-soopsok-hanbang-land-2.jpg",
+          "alt": "Soopsok Hanbang Land venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/sauna-soopsok-hanbang-land-3.jpg",
+          "alt": "Soopsok Hanbang Land venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "sauna-sparex-good-morning-city",
@@ -151,14 +437,56 @@
       "summaryEn": "Large 24-hour Hanok-interior jjimjilbang right next to DDP—bring some cash for snacks and hair dryers.",
       "beginnerFriendly": true,
       "foreignLanguageNote": "Entry accepts cards; bring KRW coins/cash for inside snacks, scrub service, and KRW 200 hair dryers.",
-      "tags": ["24 hours", "Hanok interior", "Near DDP"]
+      "tags": [
+        "24 hours",
+        "Hanok interior",
+        "Near DDP"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/sauna-sparex-good-morning-city-1.jpg",
+          "alt": "Sparex Good Morning City venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/sauna-sparex-good-morning-city-2.jpg",
+          "alt": "Sparex Good Morning City venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/sauna-sparex-good-morning-city-3.jpg",
+          "alt": "Sparex Good Morning City venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "sauna-hwanggeum-spa",
       "areaEn": "Hwanghak-dong · Jung-gu",
       "summaryEn": "Spacious 24-hour local-favorite jjimjilbang inside Lotte Castle Venezia Mega Mall (enter via Ground Gate 6).",
       "foreignLanguageNote": "Wristband key tracks snacks/drinks for settlement upon exit. Enter via Ground Floor Gate 6 to reach B2.",
-      "tags": ["24 hours", "Wristband pay", "Local favorite"]
+      "tags": [
+        "24 hours",
+        "Wristband pay",
+        "Local favorite"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/sauna-hwanggeum-spa-1.jpg",
+          "alt": "Hwanggeum Spa venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/sauna-hwanggeum-spa-2.jpg",
+          "alt": "Hwanggeum Spa venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/sauna-hwanggeum-spa-3.jpg",
+          "alt": "Hwanggeum Spa venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     },
     {
       "id": "sauna-the-park-spa-land",
@@ -167,7 +495,28 @@
       "editorialBodyEn": "Rarely listed in mainstream tourist blogs, The Park Spa Land is an easy 3-stop Line 2 ride from Hongdae with spotless baths, a women-only sleeping room, free hair dryers, and luggage storage near the front desk.",
       "beginnerFriendly": true,
       "foreignLanguageNote": "Foreign credit cards accepted; luggage can be kept near the front desk.",
-      "tags": ["Foreign cards OK", "Luggage friendly", "24 hours"]
+      "tags": [
+        "Foreign cards OK",
+        "Luggage friendly",
+        "24 hours"
+      ],
+      "photos": [
+        {
+          "url": "/images/places/sauna-the-park-spa-land-1.jpg",
+          "alt": "The Park Spa Land venue photo 1",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/sauna-the-park-spa-land-2.jpg",
+          "alt": "The Park Spa Land venue photo 2",
+          "credit": "Google Maps"
+        },
+        {
+          "url": "/images/places/sauna-the-park-spa-land-3.jpg",
+          "alt": "The Park Spa Land venue photo 3",
+          "credit": "Google Maps"
+        }
+      ]
     }
   ]
 }
