@@ -1,0 +1,857 @@
+{
+  "mapName": "My favorite sports in Seoul",
+  "mapDescription": "Hi everyone!\n\nMany of you have asked me where you can play sports, learn new sports, or work out in Seoul.\n\nI often search online and visit these places myself to check out their facilities. I then share information about where they are located and how you can use them.\n\nSo, here are some places you might like to visit!\n\nSo far, I've added gyms, badminton courts, and boxing clubs. Additionally, I've included some traditional Korean saunas (jjimjilbangs), where you can rest, unwind, and relax.",
+  "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+  "exportedAt": "2026-11-28T14:48:26.781Z",
+  "folders": [
+    {
+      "name": "Gym",
+      "category": "gym",
+      "count": 5
+    },
+    {
+      "name": "Badminton",
+      "category": "badminton",
+      "count": 0
+    },
+    {
+      "name": "Boxing",
+      "category": "boxing",
+      "count": 10
+    },
+    {
+      "name": "Sauna",
+      "category": "sauna",
+      "count": 4
+    }
+  ],
+  "places": [
+    {
+      "id": "gym-roma-gym",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Gym",
+      "category": "gym",
+      "rawName": "Roma Gym 로마짐",
+      "nameEn": "Roma Gym",
+      "nameKo": "로마짐",
+      "coordinates": {
+        "lat": 37.5500492,
+        "lng": 126.9154179
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: KRW 330,000",
+          "Day Pass: From KRW 20,000"
+        ],
+        "extraNotes": [],
+        "ratingText": "★★★★☆",
+        "locationText": "2F",
+        "openingDays": "Mon - Sunday",
+        "openingHours": [
+          "06:00 - 24:00 (Mon - Friday)",
+          "10:00 - 20:00 (Sat - Sunday)"
+        ],
+        "facilitiesSummary": "Nice and clean condition, fairly wide space btween machines. Not very crowded at the peak time. Overall, a high-quality gym around this area."
+      },
+      "rawDescriptionLines": [
+        "Rating : ★★★★☆",
+        "- 2F.",
+        "- Monthly Membership: KRW 330,000",
+        "- Day Pass: From KRW 20,000",
+        "- Opening Days: Mon - Sunday",
+        "- Opening Hours:",
+        "06:00 - 24:00 (Mon - Friday)",
+        "10:00 - 20:00 (Sat - Sunday)",
+        "- Facilities: Nice and clean condition, fairly wide space btween machines. Not very crowded at the peak time. Overall, a high-quality gym around this area.",
+        "Naver map (link): https://map.naver.com/p/search/%EB%A1%9C%EB%A7%88%EC%A7%90/place/1908327064?c=16.92,0,0,0,dh&placePath=%3Fbk_query%253D%2525EB%2525A1%25259C%2525EB%2525A7%252588%2525EC%2525A7%252590%2526entry%253Dbmp"
+      ],
+      "naverMapUrl": "https://map.naver.com/p/search/%EB%A1%9C%EB%A7%88%EC%A7%90/place/1908327064?c=16.92,0,0,0,dh&placePath=%3Fbk_query%253D%2525EB%2525A1%25259C%2525EB%2525A7%252588%2525EC%2525A7%252590%2526entry%253Dbmp",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Roma%20Gym%20%EB%A1%9C%EB%A7%88%EC%A7%90",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "gym-royal-gym-2",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Gym",
+      "category": "gym",
+      "rawName": "Royal Gym 2 로얄짐 2호점",
+      "nameEn": "Royal Gym 2",
+      "nameKo": "로얄짐 2호점",
+      "coordinates": {
+        "lat": 37.5477623,
+        "lng": 126.9179552
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: Contact required",
+          "Day Pass: From KRW 16,500"
+        ],
+        "extraNotes": [],
+        "ratingText": "★★★☆☆",
+        "locationText": "B1",
+        "openingDays": "Mon - Sunday",
+        "openingHours": [
+          "06:00 - 24:00 (Mon - Friday)",
+          "10:00 - 17:00 (Sat - Sunday)"
+        ],
+        "facilitiesSummary": "Machines and racks are little old, but have various machines. little bit cramped between machines.The best thing of here is value (Especiall if you want a daily visit)."
+      },
+      "rawDescriptionLines": [
+        "Rating : ★★★☆☆",
+        "- B1.",
+        "- Monthly Membership: Contact required",
+        "- Day Pass: From KRW 16,500",
+        "- Opening Days: Mon - Sunday",
+        "- Opening Hours:",
+        "06:00 - 24:00 (Mon - Friday)",
+        "10:00 - 17:00 (Sat - Sunday)",
+        "- Facilities: Machines and racks are little old, but have various machines. little bit cramped between machines.The best thing of here is value (Especiall if you want a daily visit).",
+        "Naver map (link): https://map.naver.com/p/search/%ED%97%AC%EC%8A%A4%EC%9E%A5/place/1230842691?c=18.30,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D2%26timestamp%3D202611232105%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%97%AC%EC%8A%A4%EC%9E%A5"
+      ],
+      "naverMapUrl": "https://map.naver.com/p/search/%ED%97%AC%EC%8A%A4%EC%9E%A5/place/1230842691?c=18.30,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D2%26timestamp%3D202611232105%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%97%AC%EC%8A%A4%EC%9E%A5",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Royal%20Gym%202%20%EB%A1%9C%EC%96%84%EC%A7%90%202%ED%98%B8%EC%A0%90",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "gym-spoany-city-hall",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Gym",
+      "category": "gym",
+      "rawName": "SpoAny (City hall) 스포애니 서울시청역점",
+      "nameEn": "SpoAny (City hall)",
+      "nameKo": "스포애니 서울시청역점",
+      "coordinates": {
+        "lat": 37.5631474,
+        "lng": 126.9751845
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Membership: KRW 165,000 (3 months)",
+          "Day Pass: KRW 25,000"
+        ],
+        "extraNotes": [
+          "This gym is a branch of the gym brand SpoAny, which has branches all over the Seoul. They also offer a full access pass for their gym."
+        ],
+        "ratingText": "★★★☆☆",
+        "locationText": "B2",
+        "openingDays": "Mon - Sunday",
+        "openingHours": [
+          "06:00 - 24:00 (Mon - Friday)",
+          "06:00 - 23:00 (Saturday)",
+          "10:00 - 18:00 (Sunday)"
+        ],
+        "facilitiesSummary": "Fairly good. A wide space for cardios, various machines. A little packed at peak times. Location is also good. But a bit expensive for one time workout."
+      },
+      "rawDescriptionLines": [
+        "Rating : ★★★☆☆",
+        "- B2.",
+        "- Membership: KRW 165,000 (3 months)",
+        "- Day Pass: KRW 25,000",
+        "- Opening Days: Mon - Sunday",
+        "- Opening Hours:",
+        "06:00 - 24:00 (Mon - Friday)",
+        "06:00 - 23:00 (Saturday)",
+        "10:00 - 18:00 (Sunday)",
+        "- Facilities: Fairly good. A wide space for cardios, various machines. A little packed at peak times. Location is also good. But a bit expensive for one time workout.",
+        "- This gym is a branch of the gym brand SpoAny, which has branches all over the Seoul. They also offer a full access pass for their gym.",
+        "Naver map (link): https://map.naver.com/p/search/%ED%97%AC%EC%8A%A4%EC%9E%A5/place/1394113072?c=16.75,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D2%26timestamp%3D202611232115%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%97%AC%EC%8A%A4%EC%9E%A5%26feedId%3D224145276060"
+      ],
+      "naverMapUrl": "https://map.naver.com/p/search/%ED%97%AC%EC%8A%A4%EC%9E%A5/place/1394113072?c=16.75,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D2%26timestamp%3D202611232115%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%97%AC%EC%8A%A4%EC%9E%A5%26feedId%3D224145276060",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=SpoAny%20(City%20hall)%20%EC%8A%A4%ED%8F%AC%EC%95%A0%EB%8B%88%20%EC%84%9C%EC%9A%B8%EC%8B%9C%EC%B2%AD%EC%97%AD%EC%A0%90",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "gym-spoany-gwanghwamun",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Gym",
+      "category": "gym",
+      "rawName": "SpoAny (Gwanghwamun) 스포애니 광화문역점",
+      "nameEn": "SpoAny (Gwanghwamun)",
+      "nameKo": "스포애니 광화문역점",
+      "coordinates": {
+        "lat": 37.5697844,
+        "lng": 126.9739006
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Membership: KRW 165,000 (3 months)",
+          "Day Pass: KRW 25,000"
+        ],
+        "extraNotes": [
+          "The best things of this gym are the location and their opening hours (24hrs in weekdays).",
+          "Also, this gym is a branch of the gym brand SpoAny, which has branches all over the Seoul. They also offer a full access pass for their gym."
+        ],
+        "ratingText": "★★★★☆",
+        "locationText": "B1",
+        "openingDays": "Mon - Sunday",
+        "openingHours": [
+          "00:00 - 24:00 (24h, Mon - Friday)",
+          "00:00 - 23:00 (Saturday)",
+          "10:00 - 18:00 (Sunday)"
+        ],
+        "facilitiesSummary": "Overall gym condition and machines are fine. Lots of treadmills and cardios."
+      },
+      "rawDescriptionLines": [
+        "Rating : ★★★★☆",
+        "- B1.",
+        "- Membership: KRW 165,000 (3 months)",
+        "- Day Pass: KRW 25,000",
+        "- Opening Days: Mon - Sunday",
+        "- Opening Hours:",
+        "00:00 - 24:00 (24h, Mon - Friday)",
+        "00:00 - 23:00 (Saturday)",
+        "10:00 - 18:00 (Sunday)",
+        "- Facilities: Overall gym condition and machines are fine. Lots of treadmills and cardios.",
+        "- The best things of this gym are the location and their opening hours (24hrs in weekdays).",
+        "- Also, this gym is a branch of the gym brand SpoAny, which has branches all over the Seoul. They also offer a full access pass for their gym.",
+        "Naver map (link):",
+        "https://map.naver.com/p/search/%ED%97%AC%EC%8A%A4%EC%9E%A5/place/1632291613?c=15.11,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D2%26timestamp%3D202611242224%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%97%AC%EC%8A%A4%EC%9E%A5"
+      ],
+      "naverMapUrl": "https://map.naver.com/p/search/%ED%97%AC%EC%8A%A4%EC%9E%A5/place/1632291613?c=15.11,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D2%26timestamp%3D202611242224%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%97%AC%EC%8A%A4%EC%9E%A5",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=SpoAny%20(Gwanghwamun)%20%EC%8A%A4%ED%8F%AC%EC%95%A0%EB%8B%88%20%EA%B4%91%ED%99%94%EB%AC%B8%EC%97%AD%EC%A0%90",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "gym-gymbox-fitness-hongdae",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Gym",
+      "category": "gym",
+      "rawName": "Gymbox Fitness (Hongdae) 짐박스피트니스 홍대점",
+      "nameEn": "Gymbox Fitness (Hongdae)",
+      "nameKo": "짐박스피트니스 홍대점",
+      "coordinates": {
+        "lat": 37.5553473,
+        "lng": 126.9223276
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Membership: KRW 43,900 - 53,800",
+          "Day Pass: KRW 15,000"
+        ],
+        "extraNotes": [
+          "The value is great considering its location and the price."
+        ],
+        "ratingText": "★★★★☆",
+        "locationText": "B1",
+        "openingDays": "Mon - Sunday",
+        "openingHours": [
+          "06:00 - 24:00 (Mon - Friday)",
+          "09:00 - 21:00 (Sat - Sunday)"
+        ],
+        "facilitiesSummary": "Nice and clean, with a wide variety of machines and equipment, and plenty of space between the racks."
+      },
+      "rawDescriptionLines": [
+        "Rating : ★★★★☆",
+        "- B1.",
+        "- Membership: KRW 43,900 - 53,800",
+        "- Day Pass: KRW 15,000",
+        "- Opening Days: Mon - Sunday",
+        "- Opening Hours:",
+        "06:00 - 24:00 (Mon - Friday)",
+        "09:00 - 21:00 (Sat - Sunday)",
+        "- Facilities: Nice and clean, with a wide variety of machines and equipment, and plenty of space between the racks.",
+        "- The value is great considering its location and the price.",
+        "Naver map (link):",
+        "https://map.naver.com/p/search/%ED%97%AC%EC%8A%A4%EC%9E%A5/place/2018466778?c=17.26,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D2%26timestamp%3D202611242249%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%97%AC%EC%8A%A4%EC%9E%A5"
+      ],
+      "naverMapUrl": "https://map.naver.com/p/search/%ED%97%AC%EC%8A%A4%EC%9E%A5/place/2018466778?c=17.26,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D2%26timestamp%3D202611242249%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%ED%97%AC%EC%8A%A4%EC%9E%A5",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Gymbox%20Fitness%20(Hongdae)%20%EC%A7%90%EB%B0%95%EC%8A%A4%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4%20%ED%99%8D%EB%8C%80%EC%A0%90",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "boxing-p-s-boxing-gym",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Boxing",
+      "category": "boxing",
+      "rawName": "P.S Boxing Gym_풍산권투체육관",
+      "nameEn": "P.S Boxing Gym",
+      "nameKo": "풍산권투체육관",
+      "coordinates": {
+        "lat": 37.5671711,
+        "lng": 126.9675056
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: KRW 200,000",
+          "3-Month Membership: KRW 450,000",
+          "6-Month Membership: KRW 900,000",
+          "Day Pass: Available upon inquiry; price negotiable"
+        ],
+        "extraNotes": [],
+        "locationText": "9F, 15-1, Saemunan-ro",
+        "openingDays": "Mon–Fri (Closed on weekends and public holidays)",
+        "openingHours": [
+          "06:00 - 22:00"
+        ],
+        "facilitiesSummary": "Traditional boxing training with experienced coaches, including a former champion-level coach and an active middleweight champion. Suitable for beginners and experienced boxers."
+      },
+      "rawDescriptionLines": [
+        "Location: 9F, 15-1, Saemunan-ro",
+        "Monthly Membership: KRW 200,000",
+        "3-Month Membership: KRW 450,000",
+        "6-Month Membership: KRW 900,000",
+        "Day Pass: Available upon inquiry; price negotiable",
+        "Opening Days: Mon–Fri (Closed on weekends and public holidays)",
+        "Opening Hours: 06:00 - 22:00",
+        "Facilities: Traditional boxing training with experienced coaches, including a former champion-level coach and an active middleweight champion. Suitable for beginners and experienced boxers.",
+        "Naver Map: https://naver.me/58N6wmx2"
+      ],
+      "naverMapUrl": "https://naver.me/58N6wmx2",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=P.S%20Boxing%20Gym%20%ED%92%8D%EC%82%B0%EA%B6%8C%ED%88%AC%EC%B2%B4%EC%9C%A1%EA%B4%80",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "boxing-big-bear-boxing-club",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Boxing",
+      "category": "boxing",
+      "rawName": "Big Bear Boxing Club_빅베어복싱클럽",
+      "nameEn": "Big Bear Boxing Club",
+      "nameKo": "빅베어복싱클럽",
+      "coordinates": {
+        "lat": 37.5529075,
+        "lng": 126.9373399
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: KRW200,000",
+          "Day Pass: Trial sessions available"
+        ],
+        "extraNotes": [],
+        "locationText": "2F, 19 Baekbeom-ro, Sinchon",
+        "openingDays": "Monday–Friday",
+        "openingHours": [
+          "11:00 - 23:00"
+        ],
+        "facilitiesSummary": "Boxing coaching, fitness training, boxing gloves and towel rental, and personalized boxing assessments."
+      },
+      "rawDescriptionLines": [
+        "Location: 2F, 19 Baekbeom-ro, Sinchon",
+        "Monthly Membership: KRW200,000",
+        "Day Pass: Trial sessions available",
+        "Opening Days: Monday–Friday",
+        "Opening Hours: 11:00 - 23:00",
+        "Facilities: Boxing coaching, fitness training, boxing gloves and towel rental, and personalized boxing assessments.",
+        "Naver Map: https://naver.me/G0Du4ydW"
+      ],
+      "naverMapUrl": "https://naver.me/G0Du4ydW",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Big%20Bear%20Boxing%20Club%20%EB%B9%85%EB%B2%A0%EC%96%B4%EB%B3%B5%EC%8B%B1%ED%81%B4%EB%9F%BD",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "boxing-great-boxing-gym",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Boxing",
+      "category": "boxing",
+      "rawName": "Great Boxing Gym_그레이트 복싱짐",
+      "nameEn": "Great Boxing Gym",
+      "nameKo": "그레이트 복싱짐",
+      "coordinates": {
+        "lat": 37.5471102,
+        "lng": 126.9329172
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: ~KRW200,000",
+          "Day Pass: Available upon inquiry; price negotiable"
+        ],
+        "extraNotes": [],
+        "locationText": "Jaeseong Building, 174 Dongmak-ro, Mapo-gu, Seoul (Floor not confirmed)",
+        "openingDays": "Mon–Fri (Weekend hours not confirmed)",
+        "openingHours": [
+          "11:00–22:30 (Mon–Fri, published class schedule)",
+          "Opens at 14:00 (Wed & Fri, according to another listing)",
+          "Break: 12:30–14:00"
+        ],
+        "facilitiesSummary": "Boxing training for beginners and experienced members, including individual and group coaching and fitness-focused boxing programs."
+      },
+      "rawDescriptionLines": [
+        "Location: Jaeseong Building, 174 Dongmak-ro, Mapo-gu, Seoul (Floor not confirmed)",
+        "Monthly Membership: ~KRW200,000",
+        "Day Pass: Available upon inquiry; price negotiable",
+        "Opening Days: Mon–Fri (Weekend hours not confirmed)",
+        "Opening Hours:",
+        "11:00–22:30 (Mon–Fri, published class schedule)",
+        "Opens at 14:00 (Wed & Fri, according to another listing)",
+        "Break: 12:30–14:00",
+        "Facilities: Boxing training for beginners and experienced members, including individual and group coaching and fitness-focused boxing programs.",
+        "Naver Map: https://naver.me/FOZZTOOT"
+      ],
+      "naverMapUrl": "https://naver.me/FOZZTOOT",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Great%20Boxing%20Gym%20%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%20%EB%B3%B5%EC%8B%B1%EC%A7%90",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "boxing-team-posse-mma-and-boxing",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Boxing",
+      "category": "boxing",
+      "rawName": "Team Posse MMA&Boxing_팀파시",
+      "nameEn": "Team Posse MMA&Boxing",
+      "nameKo": "팀파시",
+      "coordinates": {
+        "lat": 37.5570717,
+        "lng": 126.9430983
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: ~KRW250,000",
+          "Day Pass: Inquiry based"
+        ],
+        "extraNotes": [],
+        "locationText": "3F, 4 Sinchonyeok-ro, Seodaemun-gu, Seoul",
+        "openingDays": "Mon–Fri (Self-training available on weekends)",
+        "openingHours": [
+          "11:00–23:00 (Mon–Fri)"
+        ],
+        "facilitiesSummary": "Boxing, kickboxing, MMA, one-on-one mitt training, group classes, and showers. Beginner-friendly training with English-speaking coaches reported."
+      },
+      "rawDescriptionLines": [
+        "Location: 3F, 4 Sinchonyeok-ro, Seodaemun-gu, Seoul",
+        "Monthly Membership: ~KRW250,000",
+        "Day Pass: Inquiry based",
+        "Opening Days: Mon–Fri (Self-training available on weekends)",
+        "Opening Hours: 11:00–23:00 (Mon–Fri)",
+        "Facilities: Boxing, kickboxing, MMA, one-on-one mitt training, group classes, and showers. Beginner-friendly training with English-speaking coaches reported.",
+        "Naver Map: https://naver.me/5iTR22s7"
+      ],
+      "naverMapUrl": "https://naver.me/5iTR22s7",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Team%20Posse%20MMA%26Boxing%20%ED%8C%80%ED%8C%8C%EC%8B%9C",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "boxing-hong-soo-hwan-jr-boxing-gym",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Boxing",
+      "category": "boxing",
+      "rawName": "Hong Soo-hwan JR Boxing Gym_ 홍수환 JR복싱 체육관",
+      "nameEn": "Hong Soo-hwan JR Boxing Gym",
+      "nameKo": "홍수환 JR복싱 체육관",
+      "coordinates": {
+        "lat": 37.5574502,
+        "lng": 126.9514874
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: KRW 200,000",
+          "Day Pass: Available upon inquiry"
+        ],
+        "extraNotes": [],
+        "locationText": "B1, Unit 6, 231 Sinchon-ro, Seodaemun-gu, Seoul",
+        "openingDays": "Mon–Fri",
+        "openingHours": [
+          "Opens at 12:00"
+        ],
+        "facilitiesSummary": "Boxing gym associated with legendary Korean boxing world champion Hong Soo-hwan. Wi-Fi, separate men's and women's restrooms, group training, reservations, and parking available."
+      },
+      "rawDescriptionLines": [
+        "Location: B1, Unit 6, 231 Sinchon-ro, Seodaemun-gu, Seoul",
+        "Monthly Membership: KRW 200,000",
+        "Day Pass: Available upon inquiry",
+        "Opening Days: Mon–Fri",
+        "Opening Hours: Opens at 12:00",
+        "Facilities: Boxing gym associated with legendary Korean boxing world champion Hong Soo-hwan. Wi-Fi, separate men's and women's restrooms, group training, reservations, and parking available.",
+        "Naver Map: https://naver.me/xbAfs48X"
+      ],
+      "naverMapUrl": "https://naver.me/xbAfs48X",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Hong%20Soo-hwan%20JR%20Boxing%20Gym%20%ED%99%8D%EC%88%98%ED%99%98%20JR%EB%B3%B5%EC%8B%B1%20%EC%B2%B4%EC%9C%A1%EA%B4%80",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "boxing-soonyeon-boxing",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Boxing",
+      "category": "boxing",
+      "rawName": "Soonyeon Boxing_수년복싱",
+      "nameEn": "Soonyeon Boxing",
+      "nameKo": "수년복싱",
+      "coordinates": {
+        "lat": 37.5565983,
+        "lng": 126.9474998
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: ~ KRW200,000",
+          "Day Pass: Available upon inquiry"
+        ],
+        "extraNotes": [],
+        "locationText": "4F, 196-1 Sinchon-ro, Mapo-gu, Seoul",
+        "openingDays": "Mon–Fri (Closed on weekends)",
+        "openingHours": [
+          "10:00–21:30 (Mon–Fri)",
+          "Break: 12:00–14:00",
+          "Class Schedule:",
+          "Morning: 10:30–11:30",
+          "Afternoon: 16:00–17:00",
+          "Evening: 19:00–20:00 / 20:00–21:00"
+        ],
+        "facilitiesSummary": "Traditional boxing gym established in 1993, offering beginner and advanced boxing training, private coaching, group classes, and self-training sessions. Wi-Fi and parking available."
+      },
+      "rawDescriptionLines": [
+        "Location: 4F, 196-1 Sinchon-ro, Mapo-gu, Seoul",
+        "Monthly Membership: ~ KRW200,000",
+        "Day Pass: Available upon inquiry",
+        "Opening Days: Mon–Fri (Closed on weekends)",
+        "Opening Hours:",
+        "10:00–21:30 (Mon–Fri)",
+        "Break: 12:00–14:00",
+        "Class Schedule:",
+        "Morning: 10:30–11:30",
+        "Afternoon: 16:00–17:00",
+        "Evening: 19:00–20:00 / 20:00–21:00",
+        "Facilities: Traditional boxing gym established in 1993, offering beginner and advanced boxing training, private coaching, group classes, and self-training sessions. Wi-Fi and parking available.",
+        "Naver Map: https://naver.me/5QsZsHug"
+      ],
+      "naverMapUrl": "https://naver.me/5QsZsHug",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Soonyeon%20Boxing%20%EC%88%98%EB%85%84%EB%B3%B5%EC%8B%B1",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "boxing-daesung-boxing-gym-hapjeong",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Boxing",
+      "category": "boxing",
+      "rawName": "Daesung Boxing Gym Hapjeong_대성권투체육관",
+      "nameEn": "Daesung Boxing Gym Hapjeong",
+      "nameKo": "대성권투체육관",
+      "coordinates": {
+        "lat": 37.5537298,
+        "lng": 126.9210588
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: KRW250,000",
+          "Day Pass: inquiry based"
+        ],
+        "extraNotes": [],
+        "locationText": "7F, 27 Seongji-gil, Mapo-gu, Seoul (3-minute walk from Hapjeong Station, Exit 7)",
+        "openingDays": "Mon–Fri (Closed on weekends)",
+        "instagramHandle": "@daesungboxing.hapjeong",
+        "openingHours": [
+          "11:00–22:30 (Mon–Fri)"
+        ],
+        "facilitiesSummary": "Boxing training and coaching. Pet-friendly, Wi-Fi, and parking available."
+      },
+      "rawDescriptionLines": [
+        "Location: 7F, 27 Seongji-gil, Mapo-gu, Seoul (3-minute walk from Hapjeong Station, Exit 7)",
+        "Monthly Membership: KRW250,000",
+        "Day Pass: inquiry based",
+        "Opening Days: Mon–Fri (Closed on weekends)",
+        "Opening Hours:",
+        "11:00–22:30 (Mon–Fri)",
+        "Facilities: Boxing training and coaching. Pet-friendly, Wi-Fi, and parking available.",
+        "Naver Map: https://naver.me/xCBIponO",
+        "Instagram: @daesungboxing.hapjeong"
+      ],
+      "naverMapUrl": "https://naver.me/xCBIponO",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Daesung%20Boxing%20Gym%20Hapjeong%20%EB%8C%80%EC%84%B1%EA%B6%8C%ED%88%AC%EC%B2%B4%EC%9C%A1%EA%B4%80",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "boxing-ws-boxing-club-hapjeong",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Boxing",
+      "category": "boxing",
+      "rawName": "WS Boxing Club Hapjeong_WS복싱클럽",
+      "nameEn": "WS Boxing Club Hapjeong",
+      "nameKo": "WS복싱클럽",
+      "coordinates": {
+        "lat": 37.5763168,
+        "lng": 126.8951641
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: KRW 200,000",
+          "Day Pass: Inquiry Based"
+        ],
+        "extraNotes": [],
+        "locationText": "2F, 5 World Cup-ro 10-gil, Mapo-gu, Seoul (4-minute walk from Mangwon Station, Exit 1)",
+        "openingDays": "Mon–Fri (Closed on weekends)",
+        "openingHours": [
+          "13:00–23:00 (Mon–Fri)"
+        ],
+        "facilitiesSummary": "Boxing training and coaching. Parking and Wi-Fi available."
+      },
+      "rawDescriptionLines": [
+        "Location: 2F, 5 World Cup-ro 10-gil, Mapo-gu, Seoul (4-minute walk from Mangwon Station, Exit 1)",
+        "Monthly Membership: KRW 200,000",
+        "Day Pass: Inquiry Based",
+        "Opening Days: Mon–Fri (Closed on weekends)",
+        "Opening Hours: 13:00–23:00 (Mon–Fri)",
+        "Facilities: Boxing training and coaching. Parking and Wi-Fi available.",
+        "Naver Map: https://naver.me/5WOkBsHS"
+      ],
+      "naverMapUrl": "https://naver.me/5WOkBsHS",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=WS%20Boxing%20Club%20Hapjeong%20WS%EB%B3%B5%EC%8B%B1%ED%81%B4%EB%9F%BD",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "boxing-shin-jong-hun-national-team-boxing-center-2nd-branch",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Boxing",
+      "category": "boxing",
+      "rawName": "Shin Jong-hun National Team Boxing Center 2nd Branch_신종훈 국가대표 복싱센터 2호점",
+      "nameEn": "Shin Jong-hun National Team Boxing Center 2nd Branch",
+      "nameKo": "신종훈 국가대표 복싱센터 2호점",
+      "coordinates": {
+        "lat": 37.558631,
+        "lng": 126.9237743
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: KRW 250,000",
+          "Day Pass: Available upon inquiry"
+        ],
+        "extraNotes": [],
+        "locationText": "B1, 210 Donggyo-ro, Mapo-gu, Seoul (3-minute walk from Hongik University Station, Exit 2)",
+        "openingDays": "Mon–Fri (Closed on weekends)",
+        "instagramHandle": "@_ntb_hongdae",
+        "openingHours": [
+          "12:00–23:00 (Mon–Fri)",
+          "Break: 13:00–16:00"
+        ],
+        "facilitiesSummary": "Boxing training and coaching, group training, wheelchair-accessible entrance, and separate men's and women's restrooms."
+      },
+      "rawDescriptionLines": [
+        "Location: B1, 210 Donggyo-ro, Mapo-gu, Seoul (3-minute walk from Hongik University Station, Exit 2)",
+        "Monthly Membership: KRW 250,000",
+        "Day Pass: Available upon inquiry",
+        "Opening Days: Mon–Fri (Closed on weekends)",
+        "Opening Hours:",
+        "12:00–23:00 (Mon–Fri)",
+        "Break: 13:00–16:00",
+        "Facilities: Boxing training and coaching, group training, wheelchair-accessible entrance, and separate men's and women's restrooms.",
+        "Naver Map: https://naver.me/5PWVhp54",
+        "Instagram: @_ntb_hongdae"
+      ],
+      "naverMapUrl": "https://naver.me/5PWVhp54",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Shin%20Jong-hun%20National%20Team%20Boxing%20Center%202nd%20Branch%20%EC%8B%A0%EC%A2%85%ED%9B%88%20%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C%20%EB%B3%B5%EC%8B%B1%EC%84%BC%ED%84%B0%202%ED%98%B8%EC%A0%90",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "boxing-extreme-s-hongdae",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Boxing",
+      "category": "boxing",
+      "rawName": "Extreme S Hongdae_익스트림에스",
+      "nameEn": "Extreme S Hongdae",
+      "nameKo": "익스트림에스",
+      "coordinates": {
+        "lat": 37.5762868,
+        "lng": 126.8932139
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Monthly Membership: KRW 200,000",
+          "KRW 580,000 (Unlimited sessions)",
+          "KRW 510,000 (3 sessions per week)",
+          "KRW 980,000 (Unlimited sessions)",
+          "KRW 850,000 (3 sessions per week)",
+          "Day Pass: Available upon inquiry"
+        ],
+        "extraNotes": [],
+        "locationText": "7 Jandari-ro 3-gil, Mapo-gu, Seoul (5-minute walk from Hapjeong Station, Exit 3)",
+        "openingDays": "Mon–Sat (Closed on Sundays)",
+        "openingHours": [
+          "11:00–22:30 (Mon–Fri)",
+          "11:00–17:00 (Sat)"
+        ],
+        "facilitiesSummary": "Boxing and fitness training, free workout clothes and towels, parking, and free self-training on Saturdays."
+      },
+      "rawDescriptionLines": [
+        "Location: 7 Jandari-ro 3-gil, Mapo-gu, Seoul (5-minute walk from Hapjeong Station, Exit 3)",
+        "Monthly Membership: KRW 200,000",
+        "3-Month Membership:",
+        "KRW 580,000 (Unlimited sessions)",
+        "KRW 510,000 (3 sessions per week)",
+        "6-Month Membership:",
+        "KRW 980,000 (Unlimited sessions)",
+        "KRW 850,000 (3 sessions per week)",
+        "Day Pass: Available upon inquiry",
+        "Opening Days: Mon–Sat (Closed on Sundays)",
+        "Opening Hours:",
+        "11:00–22:30 (Mon–Fri)",
+        "11:00–17:00 (Sat)",
+        "Facilities: Boxing and fitness training, free workout clothes and towels, parking, and free self-training on Saturdays.",
+        "Naver Map: https://naver.me/G4WoOC7z"
+      ],
+      "naverMapUrl": "https://naver.me/G4WoOC7z",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Extreme%20S%20Hongdae%20%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%A6%BC%EC%97%90%EC%8A%A4",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "sauna-soopsok-hanbang-land",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Sauna",
+      "category": "sauna",
+      "rawName": "Soopsok Hanbang Land 숲속한방랜드",
+      "nameEn": "Soopsok Hanbang Land",
+      "nameKo": "숲속한방랜드",
+      "coordinates": {
+        "lat": 37.5702503,
+        "lng": 126.9457016
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Entry Fee: KRW 17,000"
+        ],
+        "extraNotes": [],
+        "locationText": "75-7, Bongwonsa-gil, Seodaemun-gu, Seoul",
+        "openingDays": "Mon–Sun (Open year-round)",
+        "openingHours": [
+          "06:30 - 22:00 (Not open overnight)"
+        ],
+        "facilitiesSummary": "Authentic traditional charcoal kiln sauna (high & medium temperatures), ice room, gender-separated naked bathhouse (43°C hot bath & scrub service), mixed-gender resting hall with mats, snack bar (ramen, baked eggs, sikhye), and an outdoor BBQ area for sweet potatoes, corn, and pork belly."
+      },
+      "rawDescriptionLines": [
+        "Location: 75-7, Bongwonsa-gil, Seodaemun-gu, Seoul",
+        "Entry Fee: KRW 17,000",
+        "Opening Days: Mon–Sun (Open year-round)",
+        "Opening Hours: 06:30 - 22:00 (Not open overnight)",
+        "Facilities: Authentic traditional charcoal kiln sauna (high & medium temperatures), ice room, gender-separated naked bathhouse (43°C hot bath & scrub service), mixed-gender resting hall with mats, snack bar (ramen, baked eggs, sikhye), and an outdoor BBQ area for sweet potatoes, corn, and pork belly.",
+        "Naver Map: https://naver.me/5IS9MpvO"
+      ],
+      "naverMapUrl": "https://naver.me/5IS9MpvO",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Soopsok%20Hanbang%20Land%20%EC%88%B2%EC%86%8D%ED%95%9C%EB%B0%A9%EB%9E%9C%EB%93%9C",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "sauna-sparex-good-morning-city",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Sauna",
+      "category": "sauna",
+      "rawName": "Sparex Good Morning City 스파렉스 굿모닝시티",
+      "nameEn": "Sparex Good Morning City",
+      "nameKo": "스파렉스 굿모닝시티",
+      "coordinates": {
+        "lat": 37.5668728,
+        "lng": 127.0072811
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Daytime Entry: KRW 12,000 (Includes 2 towels & jjimjilbang uniform)",
+          "Nighttime Entry: KRW 15,000 (Includes 2 towels & jjimjilbang uniform)"
+        ],
+        "extraNotes": [
+          "Tip: Card accepted for entry, but bring cash/coins for inside snacks, scrub, and hair dryers (KRW 200)."
+        ],
+        "locationText": "B3, Good Morning City, 247, Jangchungdan-ro, Jung-gu, Seoul",
+        "openingDays": "Mon–Sun (Open year-round)",
+        "openingHours": [
+          "Open 24 hours"
+        ],
+        "facilitiesSummary": "Large 24-hour jjimjilbang featuring traditional Korean Hanok-style wooden interiors right next to DDP. Includes hot/cold baths, themed sauna rooms, sleeping zones, fitness area, food court, and scrub/massage services."
+      },
+      "rawDescriptionLines": [
+        "Location: B3, Good Morning City, 247, Jangchungdan-ro, Jung-gu, Seoul",
+        "Daytime Entry: KRW 12,000 (Includes 2 towels & jjimjilbang uniform)",
+        "Nighttime Entry: KRW 15,000 (Includes 2 towels & jjimjilbang uniform)",
+        "Opening Days: Mon–Sun (Open year-round)",
+        "Opening Hours: Open 24 hours",
+        "Facilities: Large 24-hour jjimjilbang featuring traditional Korean Hanok-style wooden interiors right next to DDP. Includes hot/cold baths, themed sauna rooms, sleeping zones, fitness area, food court, and scrub/massage services. Tip: Card accepted for entry, but bring cash/coins for inside snacks, scrub, and hair dryers (KRW 200).",
+        "Naver Map: https://naver.me/IDFUNoEo"
+      ],
+      "naverMapUrl": "https://naver.me/IDFUNoEo",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Sparex%20Good%20Morning%20City%20%EC%8A%A4%ED%8C%8C%EB%A0%89%EC%8A%A4%20%EA%B5%BF%EB%AA%A8%EB%8B%9D%EC%8B%9C%ED%8B%B0",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "sauna-hwanggeum-spa",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Sauna",
+      "category": "sauna",
+      "rawName": "Hwanggeum Spa 황금스파",
+      "nameEn": "Hwanggeum Spa",
+      "nameKo": "황금스파",
+      "coordinates": {
+        "lat": 37.5711359,
+        "lng": 127.0203349
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Entry Fee: Approx. KRW 13,000–14,000 (Jjimjilbang uniform: +KRW 1,000)"
+        ],
+        "extraNotes": [
+          "Tip: The mall basement is maze-like—find Gate 6 on the ground floor and take the escalator/elevator directly to B2."
+        ],
+        "locationText": "B2, Lotte Castle Venezia Mega Mall (Enter via Ground Floor Gate 6), 2545, Hwanghak-dong, Jung-gu, Seoul",
+        "openingDays": "Mon–Sun (Open year-round)",
+        "openingHours": [
+          "Open 24 hours"
+        ],
+        "facilitiesSummary": "Spacious local-favorite jjimjilbang with hot/cold jacuzzis, steam rooms, fire sweat room, oxygen room, sleeping space, snack bar, and restaurant. In-house food/drinks are scanned via wristband key and paid upon exit."
+      },
+      "rawDescriptionLines": [
+        "Location: B2, Lotte Castle Venezia Mega Mall (Enter via Ground Floor Gate 6), 2545, Hwanghak-dong, Jung-gu, Seoul",
+        "Entry Fee: Approx. KRW 13,000–14,000 (Jjimjilbang uniform: +KRW 1,000)",
+        "Opening Days: Mon–Sun (Open year-round)",
+        "Opening Hours: Open 24 hours",
+        "Facilities: Spacious local-favorite jjimjilbang with hot/cold jacuzzis, steam rooms, fire sweat room, oxygen room, sleeping space, snack bar, and restaurant. In-house food/drinks are scanned via wristband key and paid upon exit.",
+        "Tip: The mall basement is maze-like—find Gate 6 on the ground floor and take the escalator/elevator directly to B2.",
+        "Naver Map: https://naver.me/FpxlSD2T"
+      ],
+      "naverMapUrl": "https://naver.me/FpxlSD2T",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Hwanggeum%20Spa%20%ED%99%A9%EA%B8%88%EC%8A%A4%ED%8C%8C",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    },
+    {
+      "id": "sauna-the-park-spa-land",
+      "source": "google-mymaps",
+      "sourceMapId": "1H3qUwgWYA-9AWfMBXpSXYqZ2wdxDhj4",
+      "folderName": "Sauna",
+      "category": "sauna",
+      "rawName": "The Park Spa Land 더파크 스파랜드",
+      "nameEn": "The Park Spa Land",
+      "nameKo": "더파크 스파랜드",
+      "coordinates": {
+        "lat": 37.5265234,
+        "lng": 126.8928727
+      },
+      "parsedAttributes": {
+        "priceLines": [
+          "Daytime Entry: KRW 10,000 (05:00 - 22:00)",
+          "Nighttime Entry: KRW 11,000 (22:00 - 05:00)",
+          "Jjimjilbang Uniform: +KRW 1,000 (Overtime fee: KRW 1,000/hr after 12 hours)"
+        ],
+        "extraNotes": [],
+        "locationText": "B1, THE PARK 365, 50, Seonyudong 1-ro, Yeongdeungpo-gu, Seoul (5-min walk from Yeongdeungpo-gu Office Station, 3 stops from Hongdae on Line 2)",
+        "openingDays": "Mon–Sun (Open year-round)",
+        "openingHours": [
+          "Open 24 hours"
+        ],
+        "facilitiesSummary": "Clean, spacious 24-hour local-favorite jjimjilbang rarely covered in tourist guides. Features wide hot/cold baths, themed sauna rooms (including a crystal room), resting & sleeping zones (with a women-only sleeping room), free hair dryers, phone charging lockers, and an in-house restaurant/snack bar (chicken, tteokbokki, bingsu). Foreign credit cards accepted; luggage can be kept near the front desk."
+      },
+      "rawDescriptionLines": [
+        "Location: B1, THE PARK 365, 50, Seonyudong 1-ro, Yeongdeungpo-gu, Seoul (5-min walk from Yeongdeungpo-gu Office Station, 3 stops from Hongdae on Line 2)",
+        "Daytime Entry: KRW 10,000 (05:00 - 22:00)",
+        "Nighttime Entry: KRW 11,000 (22:00 - 05:00)",
+        "Jjimjilbang Uniform: +KRW 1,000 (Overtime fee: KRW 1,000/hr after 12 hours)",
+        "Opening Days: Mon–Sun (Open year-round)",
+        "Opening Hours: Open 24 hours",
+        "Facilities: Clean, spacious 24-hour local-favorite jjimjilbang rarely covered in tourist guides. Features wide hot/cold baths, themed sauna rooms (including a crystal room), resting & sleeping zones (with a women-only sleeping room), free hair dryers, phone charging lockers, and an in-house restaurant/snack bar (chicken, tteokbokki, bingsu). Foreign credit cards accepted; luggage can be kept near the front desk.",
+        "Naver Map: https://naver.me/GG7tmhFI"
+      ],
+      "naverMapUrl": "https://naver.me/GG7tmhFI",
+      "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=The%20Park%20Spa%20Land%20%EB%8D%94%ED%8C%8C%ED%81%AC%20%EC%8A%A4%ED%8C%8C%EB%9E%9C%EB%93%9C",
+      "importedAt": "2026-11-28T14:48:26.781Z"
+    }
+  ]
+}

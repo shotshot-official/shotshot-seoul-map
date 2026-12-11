@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js / Build outputs
+.next/
+out/
+build/
+dist/
+
+# Environment files (keep .env.example committed)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# TypeScript & caches
+*.tsbuildinfo
+.eslintcache
+
+# Deployment
+.vercel/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log

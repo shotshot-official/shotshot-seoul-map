@@ -1,0 +1,152 @@
+{
+  "routes": [
+    {
+      "id": "route-gwanghwamun-ikseon-walk",
+      "theme": "photo",
+      "themeLabelEn": "Photo Walk",
+      "themeLabelKo": "스냅 코스",
+      "status": "pilot-draft",
+      "titleEn": "Palace Wall to Ikseon Hanok Photo Walk",
+      "titleKo": "경복궁 돌담길 · 익선동 스냅 코스",
+      "areaEn": "Gwanghwamun · Bukchon · Ikseon-dong",
+      "summaryEn": "A compact heritage-and-alley walking route linking royal palace stone walls, hillside Hanok rooftops, and narrow lantern lanes in central Seoul.",
+      "estimatedMinutes": 75,
+      "distanceMeters": 2800,
+      "isPublished": true,
+      "stops": [
+        {
+          "order": 1,
+          "category": "photo-spot",
+          "titleEn": "Gyeongbokgung Stone Wall & Geonchunmun Gate",
+          "titleKo": "경복궁 동십자각 · 건춘문 돌담길",
+          "coordinates": { "lat": 37.5778, "lng": 126.9799 },
+          "spotHighlight": "Clean granite palace wall perspective with wide sidewalks and minimal visual clutter.",
+          "recommendedTimeOfDay": "09:00–10:30 or late afternoon golden hour",
+          "tipLabelEn": "Best light",
+          "tipLabelKo": "추천 시간",
+          "tipText": "09:00–10:30 or late afternoon golden hour"
+        },
+        {
+          "order": 2,
+          "category": "photo-spot",
+          "titleEn": "Samcheong-dong Quiet Stairway Terrace",
+          "titleKo": "삼청동 돌계단 전망 포인트",
+          "coordinates": { "lat": 37.5819, "lng": 126.9821 },
+          "spotHighlight": "Layered traditional tiled roofs stepping down toward downtown Seoul.",
+          "recommendedTimeOfDay": "Late afternoon warm side-light",
+          "tipLabelEn": "Best light",
+          "tipLabelKo": "추천 시간",
+          "tipText": "Late afternoon warm side-light"
+        },
+        {
+          "order": 3,
+          "category": "photo-spot",
+          "titleEn": "Anguk Hanok Courtyard Lane",
+          "titleKo": "안국 · 운니동 한옥 골목길",
+          "coordinates": { "lat": 37.5764, "lng": 126.9866 },
+          "spotHighlight": "Low-traffic wooden eaves and stone courtyard framing ideal for natural portraits.",
+          "recommendedTimeOfDay": "Midday shade or dusk",
+          "tipLabelEn": "Best light",
+          "tipLabelKo": "추천 시간",
+          "tipText": "Midday shade or dusk"
+        },
+        {
+          "order": 4,
+          "category": "photo-spot",
+          "titleEn": "Ikseon-dong Hanok Grid Alleys",
+          "titleKo": "익선동 한옥거리",
+          "coordinates": { "lat": 37.5744, "lng": 126.9896 },
+          "spotHighlight": "Narrow 1920s urban Hanok corridors with warm storefront lighting near sunset.",
+          "recommendedTimeOfDay": "17:30–19:30 (avoid peak weekend crush if shooting portraits)",
+          "tipLabelEn": "Best light",
+          "tipLabelKo": "추천 시간",
+          "tipText": "17:30–19:30 (avoid peak weekend crush if shooting portraits)"
+        }
+      ],
+      "pathCoordinates": [
+        { "lat": 37.5778, "lng": 126.9799 },
+        { "lat": 37.5819, "lng": 126.9821 },
+        { "lat": 37.5764, "lng": 126.9866 },
+        { "lat": 37.5744, "lng": 126.9896 }
+      ],
+      "serviceCta": {
+        "type": "snap-photography",
+        "enabled": true,
+        "headline": "Want great travel photos along this route?",
+        "description": "Try Shotshot's paid snap photography pilot—guided by our Seoul camera team across these walkable stops.",
+        "ctaLabel": "Inquire about Snap Session (Pilot)"
+      },
+      "snapServiceCta": {
+        "type": "snap-photography",
+        "enabled": true,
+        "headline": "Want great travel photos along this route?",
+        "description": "Try Shotshot's paid snap photography pilot—guided by our Seoul camera team across these walkable stops.",
+        "ctaLabel": "Inquire about Snap Session (Pilot)"
+      }
+    },
+    {
+      "id": "route-hongdae-sweat-and-kiln",
+      "theme": "sport-recovery",
+      "themeLabelEn": "Sport & Sauna",
+      "themeLabelKo": "운동 · 사우나",
+      "status": "pilot-draft",
+      "titleEn": "Hongdae Strength, Boxing & Charcoal Sauna Loop",
+      "titleKo": "홍대 · 신촌 운동 & 참숯 찜질 회복 코스",
+      "areaEn": "Hongdae · Sinchon · Bongwon-dong",
+      "summaryEn": "Pair a strength or boxing drop-in near Hongdae and Sinchon with a traditional oak-charcoal kiln recovery session up in Bongwon-dong.",
+      "estimatedMinutes": 165,
+      "distanceMeters": 3400,
+      "isPublished": true,
+      "stops": [
+        {
+          "order": 1,
+          "placeId": "gym-gymbox-fitness-hongdae",
+          "category": "gym",
+          "titleEn": "Gymbox Fitness (Hongdae)",
+          "titleKo": "짐박스피트니스 홍대점",
+          "coordinates": { "lat": 37.5553473, "lng": 126.9223276 },
+          "spotHighlight": "Start with a high-energy strength and conditioning warm-up right by Hongik Univ. Station before heading east.",
+          "tipLabelEn": "Activity note",
+          "tipLabelKo": "이용 팁",
+          "tipText": "Check day-pass desk hours before peak evening rush"
+        },
+        {
+          "order": 2,
+          "placeId": "boxing-team-posse-mma-and-boxing",
+          "category": "boxing",
+          "titleEn": "Team Posse MMA & Boxing",
+          "titleKo": "팀파시",
+          "coordinates": { "lat": 37.5570717, "lng": 126.9430983 },
+          "spotHighlight": "A short transit or brisk jog from Hongdae brings you to Sinchon for structured padwork and bag rounds.",
+          "tipLabelEn": "Activity note",
+          "tipLabelKo": "이용 팁",
+          "tipText": "Bring clean indoor training shoes and hand wraps for beginner trial rounds"
+        },
+        {
+          "order": 3,
+          "placeId": "sauna-soopsok-hanbang-land",
+          "category": "sauna",
+          "titleEn": "Soopsok Hanbang Land",
+          "titleKo": "숲속한방랜드",
+          "coordinates": { "lat": 37.5702503, "lng": 126.9457016 },
+          "spotHighlight": "Finish uphill at an oak-wood charcoal kiln jjimjilbang—ideal for deep muscle recovery after training.",
+          "tipLabelEn": "Recovery note",
+          "tipLabelKo": "회복 팁",
+          "tipText": "Order roasted sweet potatoes or sikhye between warm and hot kiln rooms"
+        }
+      ],
+      "pathCoordinates": [
+        { "lat": 37.5553473, "lng": 126.9223276 },
+        { "lat": 37.5570717, "lng": 126.9430983 },
+        { "lat": 37.5702503, "lng": 126.9457016 }
+      ],
+      "serviceCta": {
+        "type": "activity-booking",
+        "enabled": true,
+        "headline": "Need help arranging drop-ins or a guided training + sauna day?",
+        "description": "Shotshot is testing local English booking support for multi-stop fitness and jjimjilbang recovery sessions in Seoul.",
+        "ctaLabel": "Inquire about Course Booking (Pilot)"
+      }
+    }
+  ]
+}

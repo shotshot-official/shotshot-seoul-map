@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T01:15:00+09:00",
+  "title": "Design System: Shotshot Map",
+  "extensions": {
+    "colorMeta": {
+      "alabaster-sheet": {
+        "role": "neutral",
+        "displayName": "Alabaster Sheet",
+        "canonical": "oklch(97.5% 0.008 82)",
+        "tonalRamp": [
+          "oklch(24% 0.01 82)",
+          "oklch(38% 0.012 82)",
+          "oklch(52% 0.012 82)",
+          "oklch(66% 0.012 82)",
+          "oklch(78% 0.011 82)",
+          "oklch(88% 0.01 82)",
+          "oklch(94% 0.009 82)",
+          "oklch(97.5% 0.008 82)"
+        ]
+      },
+      "parchment-canvas": {
+        "role": "neutral",
+        "displayName": "Parchment Canvas",
+        "canonical": "oklch(94.6% 0.013 82)",
+        "tonalRamp": [
+          "oklch(24% 0.012 82)",
+          "oklch(38% 0.014 82)",
+          "oklch(52% 0.015 82)",
+          "oklch(66% 0.015 82)",
+          "oklch(78% 0.015 82)",
+          "oklch(88% 0.014 82)",
+          "oklch(94.6% 0.013 82)",
+          "oklch(98% 0.006 82)"
+        ]
+      },
+      "travertine-route": {
+        "role": "tertiary",
+        "displayName": "Soft Travertine",
+        "canonical": "oklch(91.8% 0.017 80)",
+        "tonalRamp": [
+          "oklch(24% 0.014 80)",
+          "oklch(38% 0.016 80)",
+          "oklch(52% 0.017 80)",
+          "oklch(66% 0.018 80)",
+          "oklch(78% 0.018 80)",
+          "oklch(86% 0.018 80)",
+          "oklch(91.8% 0.017 80)",
+          "oklch(97% 0.007 80)"
+        ]
+      },
+      "stone-band": {
+        "role": "neutral",
+        "displayName": "Stone Band",
+        "canonical": "oklch(88.8% 0.02 79)",
+        "tonalRamp": [
+          "oklch(24% 0.015 79)",
+          "oklch(38% 0.018 79)",
+          "oklch(52% 0.02 79)",
+          "oklch(66% 0.021 79)",
+          "oklch(78% 0.021 79)",
+          "oklch(88.8% 0.02 79)",
+          "oklch(93% 0.014 79)",
+          "oklch(97% 0.006 79)"
+        ]
+      },
+      "sandstone-ochre": {
+        "role": "secondary",
+        "displayName": "Sandstone Ochre",
+        "canonical": "oklch(67.2% 0.048 76)",
+        "tonalRamp": [
+          "oklch(24% 0.025 76)",
+          "oklch(36% 0.035 76)",
+          "oklch(48% 0.042 76)",
+          "oklch(58% 0.048 76)",
+          "oklch(67.2% 0.048 76)",
+          "oklch(77% 0.042 76)",
+          "oklch(86% 0.03 76)",
+          "oklch(94% 0.015 76)"
+        ]
+      },
+      "charred-timber": {
+        "role": "primary",
+        "displayName": "Charred Timber",
+        "canonical": "oklch(27.5% 0.012 65)",
+        "tonalRamp": [
+          "oklch(18% 0.01 65)",
+          "oklch(27.5% 0.012 65)",
+          "oklch(38% 0.014 65)",
+          "oklch(50% 0.014 65)",
+          "oklch(62% 0.012 65)",
+          "oklch(75% 0.01 65)",
+          "oklch(87% 0.008 65)",
+          "oklch(95% 0.004 65)"
+        ]
+      },
+      "umber-secondary": {
+        "role": "secondary",
+        "displayName": "Umber Secondary",
+        "canonical": "oklch(33.2% 0.014 68)",
+        "tonalRamp": [
+          "oklch(20% 0.01 68)",
+          "oklch(33.2% 0.014 68)",
+          "oklch(44% 0.014 68)",
+          "oklch(56% 0.013 68)",
+          "oklch(68% 0.012 68)",
+          "oklch(80% 0.01 68)",
+          "oklch(90% 0.007 68)",
+          "oklch(96% 0.003 68)"
+        ]
+      },
+      "umbrage-muted": {
+        "role": "secondary",
+        "displayName": "Umbrage Muted",
+        "canonical": "oklch(49.5% 0.021 72)",
+        "tonalRamp": [
+          "oklch(24% 0.015 72)",
+          "oklch(36% 0.018 72)",
+          "oklch(49.5% 0.021 72)",
+          "oklch(60% 0.02 72)",
+          "oklch(72% 0.018 72)",
+          "oklch(83% 0.014 72)",
+          "oklch(91% 0.01 72)",
+          "oklch(97% 0.005 72)"
+        ]
+      },
+      "accent-boxing": {
+        "role": "accent",
+        "displayName": "Terracotta Boxing",
+        "canonical": "oklch(61.5% 0.118 32)",
+        "tonalRamp": [
+          "oklch(30% 0.07 32)",
+          "oklch(44% 0.095 32)",
+          "oklch(61.5% 0.118 32)",
+          "oklch(75% 0.085 32)",
+          "oklch(88% 0.045 32)"
+        ]
+      },
+      "accent-gym": {
+        "role": "accent",
+        "displayName": "Slate Steel Gym",
+        "canonical": "oklch(57.2% 0.052 232)",
+        "tonalRamp": [
+          "oklch(28% 0.035 232)",
+          "oklch(42% 0.045 232)",
+          "oklch(57.2% 0.052 232)",
+          "oklch(72% 0.04 232)",
+          "oklch(88% 0.02 232)"
+        ]
+      },
+      "accent-sauna": {
+        "role": "accent",
+        "displayName": "Hinoki Amber Sauna",
+        "canonical": "oklch(68.2% 0.11 66)",
+        "tonalRamp": [
+          "oklch(32% 0.06 66)",
+          "oklch(50% 0.09 66)",
+          "oklch(68.2% 0.11 66)",
+          "oklch(80% 0.08 66)",
+          "oklch(91% 0.04 66)"
+        ]
+      },
+      "accent-badminton": {
+        "role": "accent",
+        "displayName": "Court Sage Badminton",
+        "canonical": "oklch(60.5% 0.065 142)",
+        "tonalRamp": [
+          "oklch(30% 0.04 142)",
+          "oklch(45% 0.055 142)",
+          "oklch(60.5% 0.065 142)",
+          "oklch(75% 0.048 142)",
+          "oklch(89% 0.025 142)"
+        ]
+      },
+      "accent-photo": {
+        "role": "accent",
+        "displayName": "Dusty Plum Photo",
+        "canonical": "oklch(57.8% 0.062 315)",
+        "tonalRamp": [
+          "oklch(28% 0.04 315)",
+          "oklch(43% 0.052 315)",
+          "oklch(57.8% 0.062 315)",
+          "oklch(73% 0.045 315)",
+          "oklch(89% 0.022 315)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Centered Marcellus SHOTSHOT MAP wordmark and large taxi card." },
+      "title": { "displayName": "Title", "purpose": "Selected venue and route titles inside Warm Alabaster detail sheets." },
+      "headline": { "displayName": "Headline", "purpose": "Venue titles and chiseled index numerals in the 2-column hang-line grid." },
+      "body": { "displayName": "Body", "purpose": "Editorial descriptions, Korean subtitles, search input, and spec values." },
+      "meta": { "displayName": "Meta", "purpose": "Natural-case shutter CTA pills and tabular-nums hours/area metadata strip." },
+      "micro": { "displayName": "Micro", "purpose": "Tracked uppercase mode links, category stamp pills, map reset/attribution pills, stepper count, and footer." }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "shutter-wipe",
+        "value": "0.22s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Single-text-node bottom-up shutter curtain wipe inside capsule CTAs."
+      },
+      {
+        "name": "star-turn",
+        "value": "0.32s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "4-point diamond marker rotating 90deg on active mode transitions."
+      },
+      {
+        "name": "drawer-expand",
+        "value": "0.26s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Smooth grid-template-rows accordion expand for the Stone Band Category Index Drawer."
+      }
+    ],
+    "breakpoints": [
+      { "name": "small", "value": "640px" },
+      { "name": "tablet-portrait", "value": "768px" },
+      { "name": "tablet-landscape", "value": "1024px" },
+      { "name": "desktop", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "3-Zone Mode Link with Star Marker",
+      "kind": "nav",
+      "refersTo": "mode-link",
+      "description": "Tracked uppercase mode toggle paired with a 4-point rotating star marker.",
+      "html": "<button class=\"ds-mode-link\" type=\"button\"><span class=\"ds-star\">✦</span><span>SPOTS 19</span></button>",
+      "css": ".ds-mode-link { display: inline-flex; align-items: center; gap: 6px; border: 0; border-bottom: 1.5px solid #2c2824; background: transparent; color: #2c2824; padding: 4px 0; font-family: 'Libre Franklin', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; } .ds-star { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-mode-link:hover .ds-star { transform: rotate(90deg); } .ds-mode-link:focus-visible { outline: 2px solid #2c2824; outline-offset: 2px; }"
+    },
+    {
+      "name": "Warm Alabaster Category Pill",
+      "kind": "chip",
+      "refersTo": "category-pill",
+      "description": "Tracked uppercase pill pairing a soft-duotone CategoryStampIcon glyph with category count.",
+      "html": "<button class=\"ds-cat-pill\" type=\"button\">BOXING 10</button>",
+      "css": ".ds-cat-pill { display: inline-flex; align-items: center; gap: 6px; border-radius: 9999px; border: 1px solid rgba(44, 40, 36, 0.45); background: #faf7f2; color: #2c2824; padding: 6px 14px; font-family: 'Libre Franklin', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; cursor: pointer; transition: background-color 0.18s ease, border-color 0.18s ease; } .ds-cat-pill:hover { background: #e2dacb; border-color: #2c2824; } .ds-cat-pill:focus-visible { outline: 2px solid #2c2824; outline-offset: 2px; }"
+    },
+    {
+      "name": "Sandstone Shutter Action Pill",
+      "kind": "button",
+      "refersTo": "shutter-cta",
+      "description": "Single-text-node sandstone pill used inside Warm Alabaster detail sheets.",
+      "html": "<a class=\"ds-shutter-sand\" href=\"#\"><span>Naver Map</span><span class=\"ds-arrow\" aria-hidden=\"true\">↗</span></a>",
+      "css": ".ds-shutter-sand { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 6px; border-radius: 9999px; border: 1px solid #2c2824; background: #a89474; color: #2c2824; padding: 8px 18px; font-family: 'Libre Franklin', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.02em; text-decoration: none; isolation: isolate; } .ds-shutter-sand::before { content: ''; position: absolute; inset: 0; z-index: -1; background: #e2dacb; transform: scaleY(0); transform-origin: bottom; transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1); } .ds-shutter-sand:hover::before { transform: scaleY(1); } .ds-arrow { transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-shutter-sand:hover .ds-arrow { transform: translate(2px, -2px); } .ds-shutter-sand:focus-visible { outline: 2px solid #2c2824; outline-offset: 2px; }"
+    },
+    {
+      "name": "Warm Alabaster Detail Sheet",
+      "kind": "card",
+      "refersTo": "detail-sheet",
+      "description": "Layered alabaster paper panel crowned with a 4px Sandstone Ochre top accent, 120px | 1fr spec table, and 01 / 19 circular stepper.",
+      "html": "<section class=\"ds-detail-sheet\"><div class=\"ds-detail-top\"><span>01 · GYM</span><span>01 / 19</span></div><h2 class=\"ds-detail-title\">Roma Gym</h2><p class=\"ds-detail-body\">Clean, spacious neighborhood weight gym in Hapjeong with wide rack spacing.</p></section>",
+      "css": ".ds-detail-sheet { background: #faf7f2; color: #2c2824; border: 1.5px solid #2c2824; border-top: 4px solid #a89474; border-radius: 0; padding: 24px; font-family: 'Noto Sans KR', sans-serif; } .ds-detail-top { display: flex; justify-content: space-between; border-bottom: 1px solid rgba(44, 40, 36, 0.2); padding-bottom: 10px; font-family: 'Libre Franklin', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; color: #6e6256; } .ds-detail-title { margin: 14px 0 0 0; font-family: 'Marcellus', serif; font-size: 22px; font-weight: 400; color: #2c2824; } .ds-detail-body { margin: 10px 0 0 0; font-size: 15px; line-height: 1.6; color: #2c2824; }"
+    },
+    {
+      "name": "Duotone Category Map Pin",
+      "kind": "custom",
+      "refersTo": "map-pin",
+      "description": "36px circular alabaster pin displaying a single centered soft-duotone category SVG without corner number overlap.",
+      "html": "<button class=\"ds-map-pin\" type=\"button\" aria-label=\"01 Roma Gym\"><span class=\"ds-map-pin-circle\"></span></button>",
+      "css": ".ds-map-pin { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; background: transparent; border: 0; padding: 0; cursor: pointer; } .ds-map-pin-circle { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 9999px; background: #faf7f2; color: #2c2824; border: 1.5px solid #2c2824; transition: background-color 0.16s ease, transform 0.16s ease; } .ds-map-pin:hover .ds-map-pin-circle { background: #a89474; outline: 2px solid #2c2824; outline-offset: 2px; transform: scale(1.12); } .ds-map-pin:focus-visible { outline: 2px solid #2c2824; outline-offset: 2px; }"
+    },
+    {
+      "name": "Parchment Underline Search Input",
+      "kind": "input",
+      "refersTo": "venue-entry",
+      "description": "Sharp 0px bottom-rule search input set over the high-contrast Warm Parchment canvas.",
+      "html": "<input class=\"ds-search\" type=\"search\" placeholder=\"Search venue, area, 로마짐\" />",
+      "css": ".ds-search { width: 100%; background: transparent; color: #2c2824; border: 0; border-bottom: 1.5px solid rgba(44, 40, 36, 0.5); border-radius: 0; padding: 8px 0; font-family: 'Noto Sans KR', sans-serif; font-size: 15px; } .ds-search::placeholder { color: #3b352f; } .ds-search:focus { outline: none; border-bottom-color: #2c2824; } .ds-search:focus-visible { outline: 2px solid #2c2824; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Warm Alabaster, Sandstone & Timber Architectural Atlas",
+    "overview": "Shotshot Map adapts the warm earthy harmony of alabaster paper (#faf7f2), natural parchment (#f3eee5), soft travertine (#ece5d8), stone band (#e2dacb), sandstone ochre (#a89474), and charred timber ink (#2c2824) inspired by sondaven.com/en—refined as a uniformly warm, calm daylight exploration surface with high contrast across bilingual venue lists and extensible multi-theme routes (Photo Walk, Sport & Sauna, etc.).",
+    "keyCharacteristics": [
+      "Cohesive warm paper-and-stone palette (#faf7f2 alabaster sheets/pins, #f3eee5 spots parchment, #ece5d8 routes travertine, #e2dacb stone header/drawer, #a89474 active pills/accents, #2c2824 ink & rules)",
+      "Natural map chrome: Reset map / Full route crosshair pill (#faf7f2), custom non-breaking bottom-right React attribution capsule, and #faf7f2 live telemetry pill",
+      "Instant-recognition soft-duotone category icons (CategoryStampIcon): dumbbell (gym), plump front-thumb boxing glove (boxing), steaming bath tub (sauna), angled shuttlecock (badminton), retro camera (photo-spot)",
+      "Clean 36px Spots pins displaying the icon alone (callouts show 01 · Name on hover/selection) and side-by-side [icon + 01] route stop capsules"
+    ],
+    "rules": [
+      {
+        "name": "The Light Paper-on-Stone Layering Rule",
+        "body": "Layer surfaces cleanly from #f3eee5 ground -> #faf7f2 opened detail sheet (crowned with a 4px #a89474 bar) -> #ece5d8 Taxi Pass block instead of inverting into harsh dark slabs.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single Palette Token Compliance Rule",
+        "body": "Restrict every CSS and Tailwind color literal across app/ and components/ strictly to the 8 tokens declared in YAML frontmatter (#faf7f2, #f3eee5, #ece5d8, #e2dacb, #a89474, #2c2824, #3b352f, #6e6256).",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep all detail panels and CTAs on light #faf7f2 / #ece5d8 paper surfaces bordered by #2c2824 and #a89474.",
+      "Do use human-friendly map button copy (Reset map / Full route, 지도 초기화 / 코스 한눈에).",
+      "Do render custom React map attribution rather than MapLibre's compact toggle control."
+    ],
+    "donts": [
+      "Don't render dark #2c2824 card slabs, overlay small corner number circles onto map pin icons, or leave undeclared colors outside the 8 tokens.",
+      "Don't violate the 6 font-size steps (32px, 22px, 18px, 15px, 13px, 11px)."
+    ]
+  }
+}

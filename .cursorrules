@@ -1,0 +1,16 @@
+# Shotshot Map — Cursor Rules
+
+Before designing, modifying, or generating any code in `shotshot-map/`, read:
+1. `AGENTS.md` (Master Harness & strict negative/positive constraints)
+2. `DESIGN.md` & `.impeccable/design.json` (Sandstone & Charred Timber Architectural Atlas visual system)
+3. `PRODUCT.md`, `docs/01-prd-mvp.md`, `docs/02-decisions-and-open-questions.md`
+4. `harness/README.md` and the relevant `harness/01..05` spec
+
+Critical Invariants:
+- NEVER use paid Google Maps JS API / Places API in MVP. Use MapLibre GL JS + free OpenStreetMap styles (`OpenFreeMap` / `CARTO`).
+- NEVER run `git` commands in the parent `shotshot-team/` root; operate strictly inside `shotshot-map/`.
+- NEVER use TypeScript `any`. Define strict interfaces in `types/`.
+- NEVER overwrite `data/curated/places.override.json` when syncing KML seed data (`data/sources/google-mymaps.seed.json`).
+- NEVER use pure white SaaS card fills on list entries, `box-shadow`, `lucide-react` icon confetti, standalone eyebrow kickers, map corner bracket overlays, or duplicate text-roll spans.
+- Enforce `#d8cebe` / `#e7e0d3` / `#cabba2` / `#2c2824` / `#a89474` / `#efeae1` duotone harmony, `Marcellus` + `Libre Franklin` + `Noto Sans KR` 6-step type ramp (`32/22/18/15/13/11px`), `.theme_on-dark` detail sleeves with `01 / 19` stepper, and `0px` square map plate.
+- Do NOT apply sibling `shotshot/` (Studio Hub) rules to this project.
